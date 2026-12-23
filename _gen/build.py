@@ -251,7 +251,7 @@ inicio = f'''<div class="noche">@BARRA@
 
 <dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
  <div class="im"><img src="@R@img/d4/e-imprenta-escaleta.webp" alt="Domingo 4.0 en el estudio Imprenta" loading="lazy"></div>
- <div class="tx"><h2 id="pop-t">Llega Domingo 4.0</h2><p class="sub">Diez estudios que cambian la forma de las herramientas, un mapa del lugar que se dibuja solo, relaciones y familias en el tiempo de tu historia y tres compañeros nuevos en pixel art.</p>
+ <div class="tx"><h2 id="pop-t">Llega Domingo 4.0</h2><p class="sub">Diez estudios que cambian la forma de las herramientas, un mapa del lugar que se dibuja solo, relaciones y familias en el tiempo de tu historia y tres compañeros nuevos en pixel art. Si ya tienes Domingo, es gratis.</p>
  <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>'''
 pagina('', 'Domingo · Escribe como si fuera domingo', 'Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.', inicio, noche=True, extra_head=f'\n<link rel="stylesheet" href="{FUENTES_EST}">')
 
@@ -381,7 +381,7 @@ precio = f'''<main id="contenido">
 <section class="w precio" style="padding-bottom:90px">
  <ol class="pasos" style="grid-template-columns:1fr;gap:12px"><li><b>Descarga gratis</b><span>Instala en Mac o Windows. La prueba empieza sola la primera vez que abres Domingo.</span></li><li><b>Escribe catorce días</b><span>Con todas las herramientas, los diez estudios y los compañeros.</span></li><li><b>Compra tu licencia</b><span>La clave llega por correo; la pegas en la app y sigues donde ibas. Si no compras, tus textos siguen abiertos para leer y exportar.</span></li></ol>
  <div class="tarjeta"><div class="num">$<span data-precio>499</span><small>MXN, pago único</small></div>
-  <ul><li>IVA incluido</li><li>Mac y Windows, para dos computadoras</li><li>Funciona sin conexión</li><li>Reembolso en 14 días si no te gusta</li></ul>
+  <ul><li>IVA incluido</li><li>Actualizaciones incluidas, como la 4.0</li><li>Mac y Windows, para dos computadoras</li><li>Funciona sin conexión</li><li>Reembolso en 14 días si no te gusta</li></ul>
   <div class="acc"><a class="btn p" data-cta data-fijo href="#">Comprar Domingo</a><a class="btn s" href="#descargas">Primero probar</a></div></div>
 </section>
 <section class="banda hoja" id="descargas"><div class="w">
@@ -399,6 +399,70 @@ precio = f'''<main id="contenido">
 </main>'''
 pagina('precio/', 'Precio y descarga · Domingo', 'Domingo cuesta $499 MXN, pago único, para dos computadoras. Descárgalo gratis y úsalo 14 días con todo.', precio)
 
+# ---------------------------------------------------------------- INSTALAR
+instalar = f"""<main id="contenido">
+<section class="w cab"><h1>Instala Domingo</h1><p class="sub">Tres pasos y a escribir. Toma unos cinco minutos, y la prueba de 14 días empieza sola, sin cuenta ni tarjeta.</p>
+<div class="camino"><a href="#descarga"><i>1</i><div><b>Descarga</b><span>el instalador de tu sistema</span></div></a><a href="#instala"><i>2</i><div><b>Instala</b><span>y ábrelo por primera vez</span></div></a><a href="#escribe"><i>3</i><div><b>Escribe</b><span>y activa si te quedas</span></div></a></div></section>
+
+<section class="paso banda hoja" id="descarga"><div class="w">
+ <div><p class="num">Paso 1</p><h2>Descarga</h2><p class="sub" style="margin-top:14px">No necesitas clave para empezar. Si ya compraste, ten a la mano la clave de tu correo de compra.</p></div>
+ <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Para Mac</b><span>macOS 11 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a></div>
+ <p class="chica" style="margin-top:16px">Descarga Domingo solo desde domingo-app.com.mx o desde los enlaces de tu correo de compra.</p></div>
+</div></section>
+
+<section class="paso" id="instala"><div class="w">
+ <div><p class="num">Paso 2</p><h2>Instala</h2><p class="sub" style="margin-top:14px">La primera vez tu computadora muestra un aviso de seguridad, porque esta versión todavía no lleva la firma digital de Apple y Microsoft. Es normal y solo pasa una vez.</p></div>
+ <div>
+  <div class="seg so" role="group" aria-label="Sistema"><button type="button" data-so="mac" aria-pressed="true">En Mac</button><button type="button" data-so="win" aria-pressed="false">En Windows</button></div>
+  <div class="so-panel" data-so="mac"><ol class="pasitos">
+   <li><div>Abre <b>Domingo-mac.dmg</b> desde tu carpeta Descargas y arrastra el ícono de Domingo a la carpeta <b>Aplicaciones</b>.</div></li>
+   <li><div>Abre Domingo desde Aplicaciones. Verás un aviso que dice que Apple no pudo verificar la app. Pulsa <b>Listo</b>.
+    <div class="dialogo mac" aria-hidden="true"><b>No se abrió «Domingo»</b><p>Apple no pudo verificar que «Domingo» esté libre de software malicioso.</p><span>Listo</span></div></div></li>
+   <li><div>Abre <b>Ajustes del Sistema</b>, entra a <b>Privacidad y seguridad</b>, baja hasta Seguridad y pulsa <b>Abrir igualmente</b>.
+    <div class="dialogo mac" aria-hidden="true"><b>Seguridad</b><p>Se bloqueó el uso de «Domingo» porque no proviene de un desarrollador identificado.</p><span>Abrir igualmente</span></div></div></li>
+   <li><div>Confirma con <b>Abrir igualmente</b> y la contraseña de tu Mac. Desde ahora Domingo abre normal.</div></li>
+  </ol>
+  <details class="extra"><summary>Si macOS dice que Domingo está dañado</summary><p style="margin:10px 0 0;color:var(--tin2)">Abre la app Terminal, pega esta línea y pulsa Enter. Después abre Domingo otra vez.</p>
+   <div class="terminal"><code id="cmd">xattr -cr /Applications/Domingo.app</code><button type="button" id="copiar">Copiar</button></div></details></div>
+  <div class="so-panel" data-so="win" hidden><ol class="pasitos">
+   <li><div>Abre <b>Domingo-windows.exe</b> desde tu carpeta Descargas. Si el navegador dice que el archivo no se descarga con frecuencia, abre el menú del archivo y elige <b>Conservar</b>.</div></li>
+   <li><div>Aparece una ventana azul que dice que Windows protegió tu PC. Pulsa <b>Más información</b>.
+    <div class="dialogo win" aria-hidden="true"><b>Windows protegió su PC</b><p>SmartScreen de Microsoft Defender impidió el inicio de una aplicación no reconocida.</p><u>Más información</u><div class="bts"><span>Ejecutar de todas formas</span><span>No ejecutar</span></div></div></div></li>
+   <li><div>Pulsa <b>Ejecutar de todas formas</b>. Ese botón aparece solo después de Más información.</div></li>
+   <li><div>Sigue el instalador. Domingo queda en el menú Inicio y en tu escritorio.</div></li>
+  </ol></div>
+ </div>
+</div></section>
+
+<section class="paso banda hoja" id="escribe"><div class="w">
+ <div><p class="num">Paso 3</p><h2>Escribe, y activa si te quedas</h2><p class="sub" style="margin-top:14px">Abre Domingo y empieza. Los días de prueba se ven en la barra de abajo.</p></div>
+ <div><ol class="pasitos">
+  <li><div>Cuando compres, la clave llega a tu correo.</div></li>
+  <li><div>Abre <b>Configuración, Licencia</b> y pulsa <b>Activar con una clave</b>.</div></li>
+  <li><div>Pega la clave y pulsa <b>Activar</b>. Necesitas internet solo en ese momento. Si la prueba termina antes, tus manuscritos siguen ahí para leer y exportar.</div></li>
+ </ol>
+ <div class="fichas"><div><b>Dos computadoras</b><span>Tu clave funciona en dos equipos tuyos, Mac o Windows.</span></div><div><b>Cambiar de equipo</b><span>En el anterior, ve a Configuración, Licencia y libera ese dispositivo.</span></div><div><b>Sin internet</b><span>Después de activar, Domingo funciona sin conexión.</span></div></div></div>
+</div></section>
+
+<section class="paso" id="actualizar"><div class="w">
+ <div><p class="num">¿Ya tenías Domingo?</p><h2>Actualizar a la 4.0</h2></div>
+ <div><p class="aviso-p">La 4.0 es gratis para quien ya tiene licencia.</p><ol class="pasitos">
+  <li><div>La app te avisa que hay una versión nueva, o pulsa <b>Buscar actualizaciones</b> en Configuración, Licencia.</div></li>
+  <li><div>Descarga el instalador de arriba e instálalo encima del anterior. No hace falta desinstalar nada.</div></li>
+  <li><div>Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</div></li>
+ </ol></div>
+</div></section>
+</main>
+<section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Listo. Ahora, a escribir.</h2><p>¿Algo no funcionó? Responde a tu correo de compra o escribe a contacto@domingo-app.com.mx.</p><div class="acc"><a class="btn p" href="@R@guia/bienvenida/">Tus primeros diez minutos</a><a class="btn g" href="@R@preguntas/">Preguntas</a></div></div></section>"""
+JS_INST = """<script>(function(){
+const bs=document.querySelectorAll('[data-so]:not(.so-panel)'),ps=document.querySelectorAll('.so-panel');
+const ver=s=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.so===s));ps.forEach(p=>p.hidden=p.dataset.so!==s)};
+bs.forEach(b=>b.addEventListener('click',()=>ver(b.dataset.so)));
+if(/Win/i.test(navigator.userAgent))ver('win');
+const c=document.getElementById('copiar');if(c)c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('cmd').textContent);c.textContent='Copiado'}catch(e){c.textContent='Selecciónala y copia'}});
+})();</script>"""
+pagina('instalar/', 'Instala Domingo', 'Cómo descargar, instalar y activar Domingo en Mac y Windows, y cómo actualizar gratis a la 4.0.', instalar, og='precio', scripts=JS_INST)
+
 # ---------------------------------------------------------------- PREGUNTAS
 FAQ = [('Empezar', [
     ('¿Puedo probar Domingo antes de comprarlo?', 'Sí. Descarga la app y úsala 14 días con todas las herramientas, sin cuenta ni tarjeta. La prueba empieza sola la primera vez que abres Domingo.'),
@@ -413,6 +477,7 @@ FAQ = [('Empezar', [
     ('¿Mis archivos de versiones anteriores abren en la 4.0?', 'Sí. Los archivos .mingo de cualquier versión abren en la 4.0, y el diseño nuevo no cambia tus datos.')]),
     ('Licencia y pago', [
     ('¿Es una suscripción?', 'No. Pagas una vez y la licencia es tuya, sin fecha de caducidad.'),
+    ('Si ya compré Domingo, ¿pago la 4.0?', 'No. Domingo 4.0 es gratis para quien ya tiene licencia. La app te avisa, o lo buscas en Configuración, Licencia; descarga la nueva versión e instálala encima. Tu licencia y tus archivos .mingo siguen como estaban.'),
     ('¿En cuántos equipos puedo usarla?', 'Tu licencia sirve para dos equipos, por ejemplo tu computadora de escritorio y tu laptop, aunque uno sea Mac y otro Windows. Para cambiar de computadora, en la anterior ve a Configuración, Licencia, y libera ese dispositivo.'),
     ('¿Y si no me gusta?', 'Tienes 14 días para pedir tu reembolso, sin preguntas. Escribe a contacto@domingo-app.com.mx.')]),
     ('Instalación', [
@@ -468,9 +533,11 @@ NOV = [('Diez estudios que cambian la forma', 'e-imprenta-escaleta', 'Escaleta d
        ('Compañeros nuevos', 'w-salita', 'Salita', ['Domingo, Misi y Yoshi rehechos en pixel art a partir de los animales reales.', 'Una salita con un cuarto distinto en cada estudio.', 'Siguen caminando por la orilla de la pantalla, sin tapar tu texto.'])]
 nov = ''.join(f'<section class="nov"><div class="tx"><h2>{t}</h2><ul>' + ''.join(f'<li>{x}</li>' for x in L) + f'</ul></div>{win(img, alt)}</section>' for t, img, alt, L in NOV)
 novedades = f'''<main id="contenido"><section class="w cab"><h1>Domingo 4.0</h1><p class="sub">Un estudio ordenado, habitado. Una casa nueva para toda la app, diez estudios que cambian la forma de las herramientas y funciones rehechas para que nada quede suelto.</p>
-<div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div></section>
+<div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div>
+<div class="gratis-4"><div><b>Gratis si ya tienes Domingo</b><span>La 4.0 no se vuelve a pagar. Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</span></div>
+<ol><li>La app te avisa que hay una versión nueva, o búscala en Configuración, Licencia.</li><li>Descarga la 4.0 e instálala encima de la anterior.</li><li>Abre tus archivos. Abren igual, ya con la casa nueva.</li></ol></div></section>
 <div class="w">{nov}</div></main>
-<section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Escribe como si fuera domingo</h2><p>Tus archivos de antes abren igual.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar</a></div></div></section>'''
+<section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Escribe como si fuera domingo</h2><p>Gratis para quien ya tiene licencia. Tus archivos de antes abren igual.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar</a></div></div></section>'''
 pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, mapa del lugar, relaciones y familia en el tiempo de la historia, una sola mesa, corrección en el texto y compañeros nuevos.', novedades)
 
 # ---------------------------------------------------------------- INSTRUCTIVO
