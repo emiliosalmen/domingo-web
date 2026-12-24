@@ -298,6 +298,9 @@ for i, e in enumerate(ESTUDIOS):
 estudios = f'''<main id="contenido">
 {vestir('Diez estudios. Una sola casa.', ver_mas=False)}
 <section class="w cab" style="padding-bottom:40px"><h2>Escribe en el estudio que se parece a ti</h2><p class="sub">Cada estudio es una persona que escribe de cierta manera. El mismo dato se ve en otra mesa: un mapa de relaciones es un reparto en Imprenta, una constelación en Aurora y fotos en el corcho en Bohemio. Cambias de estudio en Configuración y tus archivos no cambian.</p></section>
+<section class="banda hoja"><div class="w"><div class="dos"><h2>¿Cuál va contigo?</h2><p class="sub">En Talleres hay un test de siete preguntas sobre cómo escribes: qué quieres tener enfrente, cómo te empieza una historia, qué te pasa al ver cuántas palabras llevas. El estudio que te sale queda abierto en ese momento.</p></div>
+{win('w-estudio-test', 'El resultado del test de estudios')}
+<ol class="pasos" style="margin-top:34px"><li><b>Haz el test</b><span>Te dice cuál, por qué y el que le sigue.</span></li><li><b>Compáralos</b><span>Los diez en una tabla: qué ves al escribir, dónde están las herramientas y para qué va bien cada uno.</span></li><li><b>Prueba uno en tres minutos</b><span>Cada estudio tiene su taller corto sobre una obra de muestra. Tu manuscrito no se toca.</span></li></ol></div></section>
 {filas}
 </main>
 <section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Los diez vienen en la app</h2><p>Prueba todos durante catorce días.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis</a></div></div></section>'''
@@ -370,7 +373,7 @@ lite = f'''<main id="contenido">
  </tbody></table>
 </div></section>
 <section class="banda"><div class="w"><h2 style="margin-bottom:30px">Empieza en tres pasos</h2>
- <ol class="pasos"><li><b>Abre Lite</b><span>Se abre en tu navegador. En computadora se escribe mejor.</span></li><li><b>Escribe</b><span>Un poema, un cuento o el principio de tu novela, con Misi al lado.</span></li><li><b>Guarda tu .mingo</b><span>Cuando quieras más, abre ese mismo archivo en la app completa.</span></li></ol>
+ <ol class="pasos"><li><b>Abre Lite</b><span>Se abre en tu navegador. En computadora se escribe mejor.</span></li><li><b>Escribe</b><span>Lo primero que te ofrece es un poema con Misi. También puedes empezar en blanco.</span></li><li><b>Guarda tu .mingo</b><span>Cuando quieras más, abre ese mismo archivo en la app completa.</span></li></ol>
 </div></section>
 </main>'''
 pagina('lite/', 'Domingo Lite · gratis en tu navegador', 'Domingo Lite: escribe gratis en el navegador, sin instalar nada, y abre tu archivo después en la app completa.', lite)
@@ -386,7 +389,7 @@ precio = f'''<main id="contenido">
 </section>
 <section class="banda hoja" id="descargas"><div class="w">
  <div class="dos"><h2>Descargar Domingo</h2><p class="sub">Descárgala gratis y úsala catorce días. Al terminar, tus manuscritos siguen ahí para leer y exportar; para seguir escribiendo, compra tu licencia.</p></div>
- <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Para Mac</b><span>macOS 11 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits</span></div></a></div>
+ <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Para Mac</b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits</span></div></a></div>
  <p style="margin-top:20px" class="chica">¿Primera vez? La <a class="enl" href="@R@instalar/">guía de instalación</a> explica el aviso de Mac y el de Windows. Sin instalar nada, prueba <a class="enl" data-lite href="@R@lite/">Domingo Lite</a>.</p>
 </div></section>
 <section class="banda"><div class="w"><h2 style="margin-bottom:10px">Antes de comprar</h2>
@@ -406,7 +409,7 @@ instalar = f"""<main id="contenido">
 
 <section class="paso banda hoja" id="descarga"><div class="w">
  <div><p class="num">Paso 1</p><h2>Descarga</h2><p class="sub" style="margin-top:14px">No necesitas clave para empezar. Si ya compraste, ten a la mano la clave de tu correo de compra.</p></div>
- <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Para Mac</b><span>macOS 11 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a></div>
+ <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Para Mac</b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a></div>
  <p class="chica" style="margin-top:16px">Descarga Domingo solo desde domingo-app.com.mx o desde los enlaces de tu correo de compra.</p></div>
 </div></section>
 
@@ -469,7 +472,7 @@ FAQ = [('Empezar', [
     ('¿Qué pasa cuando terminan los 14 días?', 'Tus manuscritos siguen ahí: puedes abrirlos, leerlos y exportarlos cuando quieras. Para volver a escribir, compra tu licencia y pega la clave en la app. Todo lo que escribiste durante la prueba se queda contigo.'),
     ('¿Qué es Domingo Lite?', 'Una versión gratuita de Domingo que se usa en el navegador, sin instalar nada. Tiene el editor, el corcho, el mapa de relaciones, el taller de poema y a Misi, con un tope de 5,000 palabras. Lo que escribas lo guardas como archivo .mingo y lo abres después en la app completa.'),
     ('¿Hay versión para Linux, iPad o teléfono?', 'Por ahora Domingo es para macOS y Windows. Si te interesa otra plataforma, escríbeme: eso ayuda a decidir qué sigue.'),
-    ('¿Qué son los estudios?', 'Diez maneras de escribir. Cada estudio cambia el color, la letra y la forma de las herramientas, pero tu manuscrito es el mismo. Se cambian en Configuración, cuando quieras.')]),
+    ('¿Qué son los estudios?', 'Diez maneras de escribir. Cada estudio cambia el color, la letra y la forma de las herramientas, pero tu manuscrito es el mismo. Se cambian en Configuración, cuando quieras. Si no sabes cuál, en Talleres hay un test de siete preguntas.')]),
     ('Tus textos', [
     ('¿Necesito internet para usar Domingo?', 'No. Domingo funciona sin conexión. Solo necesitas internet para descargarla y activar tu licencia.'),
     ('¿Puedo traer lo que ya escribí?', 'Sí. Puedes abrir un manuscrito de Word, PDF, texto, Markdown o Scrivener 2 y 3. Domingo propone capítulos, personajes, lugares, objetos y escenas, y tú revisas cada paso antes de crear nada.'),
@@ -525,6 +528,7 @@ pagina('historia/', 'Historia · Domingo', 'Domingo se llama como el chihuahua d
 
 # ---------------------------------------------------------------- NOVEDADES 4.0
 NOV = [('Diez estudios que cambian la forma', 'e-imprenta-escaleta', 'Escaleta de Imprenta', ['Cada estudio es una persona que escribe de cierta manera, con su color, su letra y sus materiales.', 'Las herramientas cambian de forma: el corcho es un estante en Acanthus, un río en Aurora y una matriz en Bauhaus.', 'Tu manuscrito es el mismo en los diez.']),
+       ('Un test para encontrar el tuyo', 'w-estudio-test', 'El resultado del test de estudios', ['Siete preguntas sobre cómo escribes, y el estudio que te sale queda abierto.', 'Una tabla para comparar los diez.', 'Un taller de tres minutos por estudio, sobre una obra de muestra.']),
        ('Un mapa del lugar que se dibuja solo', 'w-geografico', 'Mapa del lugar', ['Pintas tierra, agua, bosque y montaña, y el mapa se traza con la cartografía de tu estudio.', 'Treinta sellos ilustrados: naturaleza, lugares y momentos del relato.', 'Las rutas salen de tus escenas, y se exporta como lámina.']),
        ('Tus personajes en el tiempo de la historia', 'w-relaciones', 'Mapa de relaciones', ['Relaciones con tipo, fuerza, dirección y el capítulo en que cambian.', 'Familia con el año de la historia: edades al día y quien ya murió se atenúa.', 'Línea de tiempo con un carril por personaje y el orden de lectura.']),
        ('Una sola mesa para tu libro', 'w-carriles', 'Carriles', ['Corcho, Esquema y Carriles comparten lo que eliges.', 'Tramas y tensión en una sola vista, con los hilos que abres y cierras.', 'Fichas con punto de vista, lugar y color.']),

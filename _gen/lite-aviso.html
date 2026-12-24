@@ -1,0 +1,9 @@
+<div id="aviso-movil" hidden style="position:fixed;inset:0;z-index:2147483000;background:rgba(23,22,19,.55);display:flex;align-items:center;justify-content:center;padding:20px">
+<div style="background:#fbf9f4;color:#23201c;max-width:380px;padding:26px 24px;border-radius:10px;font-family:'Instrument Sans',system-ui,sans-serif;font-size:16px;line-height:1.5;box-shadow:0 20px 50px rgba(0,0,0,.35)">
+<div style="font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:28px;margin-bottom:8px">Domingo Lite</div>
+<p style="margin:0 0 18px">Domingo es una app para computadora. En una pantalla chica cabe, pero se disfruta mucho mejor en una laptop o de escritorio.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button id="aviso-seguir" type="button" style="font:inherit;font-weight:600;background:#1f4d46;color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer">Probar de todos modos</button>
+<a href="../" style="font:inherit;color:#1f4d46;padding:10px 6px;text-decoration:underline">Volver al sitio</a>
+</div></div></div>
+<script>(function(){try{if(matchMedia('(max-width: 760px)').matches&&!sessionStorage.getItem('lite-movil')){var a=document.getElementById('aviso-movil');a.hidden=false;document.getElementById('aviso-seguir').onclick=function(){a.remove();try{sessionStorage.setItem('lite-movil','1')}catch(e){}}}}catch(e){}})()</script>
