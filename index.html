@@ -1,230 +1,104 @@
-<!DOCTYPE html>
-<html lang="es-MX" data-raiz="">
+<!doctype html>
+<html lang="es" data-raiz="">
 <head>
 <meta charset="utf-8">
-<script src="prueba.js"></script>
-<script src="novedades.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Domingo · Escribe como si fuera domingo</title>
-<meta name="description" content="Domingo es un estudio de escritura para macOS y Windows. Novela, cuento, tesis, guion y diario en un solo archivo tuyo, sin conexión y sin suscripción.">
+<meta name="description" content="Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.">
 <link rel="canonical" href="https://domingo-app.com.mx/">
-<link rel="icon" type="image/png" sizes="32x32" href="img/icono-32.png">
-<link rel="icon" type="image/png" sizes="512x512" href="img/icono-512.png">
-<link rel="apple-touch-icon" href="img/icono-180.png">
-<meta name="theme-color" content="#F8F3E4">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_MX">
-<meta property="og:site_name" content="Domingo">
-<meta property="og:title" content="Domingo · Escribe como si fuera domingo">
-<meta property="og:description" content="Domingo es un estudio de escritura para macOS y Windows. Novela, cuento, tesis, guion y diario en un solo archivo tuyo, sin conexión y sin suscripción.">
-<meta property="og:url" content="https://domingo-app.com.mx/">
-<meta property="og:image" content="https://domingo-app.com.mx/img/og/inicio.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<link rel="icon" href="img/icono-domingo.png"><link rel="apple-touch-icon" href="img/icono-180.png">
+<meta name="theme-color" content="#1C1915">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Domingo">
+<meta property="og:title" content="Domingo · Escribe como si fuera domingo"><meta property="og:description" content="Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.">
+<meta property="og:url" content="https://domingo-app.com.mx/"><meta property="og:image" content="https://domingo-app.com.mx/img/og/inicio.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/sitio.css">
-<link rel="stylesheet" href="css/movimiento.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Domingo","applicationCategory":"Writing application","operatingSystem":"macOS, Windows","inLanguage":"es","author":{"@type":"Person","name":"Emilio Saldaña"},"offers":{"@type":"Offer","price":"499","priceCurrency":"MXN"},"url":"https://domingo-app.com.mx/","image":"https://domingo-app.com.mx/img/icono-512.png"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..600&family=Outfit:wght@300;400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Cinzel:wght@500&family=Young+Serif&family=Lora:ital@0;1&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Serif:wght@600&family=Crimson+Pro:wght@600&family=Libre+Baskerville:wght@700&family=Work+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/d4.css">
+<script src="novedades.js"></script>
+<script defer data-auto-init src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js"></script>
 </head>
 <body>
-<div class="aviso-conv"><div class="envoltura"><b>Convocatoria</b><span><span class="largo">Busco 5 escritores para usar Domingo dos semanas y platicar conmigo.</span><span class="corto">Busco 5 escritores.</span></span><a href="historia/#convocatoria"><span class="largo">Ver cómo participar</span><span class="corto">Participar</span></a></div></div>
-<header class="barra">
-  <div class="envoltura">
-    <a class="marca" href="./" aria-label="Domingo, inicio"><img src="img/logo.png" alt="" width="46" height="29">Domingo</a>
-    <nav class="pestanas" id="pestanas" aria-label="Secciones"><a href="" aria-current="page">Inicio</a><a href="lite/">Domingo Lite<span class=gratis>gratis</span></a><a href="funciones/">Funciones</a><a href="estilos/">Estilos</a><a href="companeros/">Compañeros</a><a href="historia/">Historia</a><a href="precio/">Precio</a><a href="preguntas/">Preguntas</a><a href="guia/">Instructivo</a></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="pestanas"><i></i><span>Menú</span></button>
-    <a class="boton primario solo-prueba" href="precio/#descargas">Descargar<span class="cta-largo"> gratis</span></a>
-    <a class="boton primario sin-prueba" data-cta data-fijo href="precio/">Comprar</a>
-  </div>
-</header>
-<main>
-
-<section class="portada">
-  <div class="envoltura">
-    <div>
-      <img class="logo" src="img/logo.png" width="480" height="302" alt="Logo de Domingo, un chihuahua dormido sobre un libro abierto.">
-      <h1>Escribe como si fuera <em>domingo</em>.</h1>
-      <p class="entrada">Un estudio de escritura en español para terminar lo que empezaste. Tu novela, tu tesis, tu guion o tu diario, en un solo archivo que es tuyo.</p>
-      <div class="acciones solo-prueba">
-        <a class="boton primario" href="precio/#descargas">Descargar gratis · 14 días</a>
-        <a class="boton secundario" data-cta href="precio/">Comprar Domingo</a>
-      </div>
-      <div class="acciones sin-prueba">
-        <a class="boton primario" data-cta data-fijo href="precio/">Comprar Domingo</a>
-        <a class="boton secundario" data-lite href="probar/">Usar Domingo Lite</a>
-      </div>
-      <p class="sistemas"><span class="solo-prueba">macOS y Windows · 14 días gratis con todo · después, pago único</span><span class="sin-prueba">macOS y Windows · sin conexión · pago único</span></p>
-      <p class="lite solo-prueba">¿Sin instalar nada? <a data-lite href="probar/">Domingo Lite</a> es gratis en tu navegador.</p>
-    </div>
-    <div class="escena"><div class="plano">
-      <div class="ventana atras" aria-hidden="true"><div class="franja"><i></i><i></i><i></i></div><img src="img/estilos/corcho-acanthus-oscuro.webp" width="1440" height="900" alt=""></div>
-      <div class="frente-c"><div class="ventana "><div class="franja"><i></i><i></i><i></i></div><img src="img/escribir.webp" width="1600" height="1000" alt="Domingo con un manuscrito abierto: estructura a la izquierda, texto al centro e inspector a la derecha."></div>
-      <img class="misi px" src="img/companeros/n_Misifu_sit0.png" width="32" height="30" alt="Misi, el gato de píxeles de la app, sentado sobre la ventana."></div>
-      <div class="nota">Misi te acompaña mientras escribes</div>
-    </div></div>
-  </div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="noche"><header class="barra"><div class="w"><a class="marca" href="" aria-label="Domingo, inicio"><img src="img/d4/logo-hoja.png" alt="" width="42" height="26">Domingo</a><nav class="pestanas" aria-label="Secciones"><a href="funciones/">Funciones</a><a href="estudios/">Estudios</a><a href="companeros/">Compañeros</a><a href="lite/">Lite<span class=gratis>gratis</span></a><a href="precio/">Precio</a><a href="guia/">Instructivo</a></nav><button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span></button><a class="btn p" href="precio/#descargas">Descargar<span class="largo">&nbsp;gratis</span></a></div></header>
+<main id="contenido">
+<section class="w portada">
+ <div><h1>Escribe como si fuera <i>domingo</i></h1>
+  <p class="lead">Un estudio cálido para tu novela, tu tesis, tu guion o tu diario. Prende la lámpara, abre tu archivo y escribe con tu propia voz, acompañado.</p>
+  <div class="acc"><a class="btn p" href="precio/#descargas">Descargar gratis · 14 días</a><a class="btn g" data-lite href="lite/">Probar Domingo Lite</a></div>
+  <p class="peq">Mac y Windows. Después, $<span data-precio>499</span> MXN una sola vez.</p></div>
+ <div class="luz"><div class="detras"></div><div class="win "><img src="img/d4/e-clasico-sepia.webp" alt="La app de Domingo con una escena abierta" width="1600" height="1000"></div></div>
 </section>
-
-<section class="banda" style="padding-top:0">
-  <div class="envoltura">
-    <div class="estado" id="cuenta" aria-live="polite">
-      <div>
-        <div class="etq" id="cuenta-estado">Preventa</div>
-        <div class="tit" id="cuenta-titulo">Domingo ya está aquí</div>
-        <p class="nota" id="cuenta-nota"></p>
-      </div>
-      <div class="reloj" id="reloj" hidden>
-        <div><span id="r-d">00</span><small>días</small></div>
-        <div><span id="r-h">00</span><small>horas</small></div>
-        <div><span id="r-m">00</span><small>min</small></div>
-        <div><span id="r-s">00</span><small>seg</small></div>
-      </div>
-    </div>
-    <div class="valores" style="margin-top:var(--s6)">
-      <div><span class="n">i.</span><h3>Tuyo</h3><p>Cada proyecto es un archivo .mingo en tu equipo, en un formato abierto y documentado.</p></div>
-      <div><span class="n">ii.</span><h3>Privado</h3><p>Sin cuenta y sin nube. Tu texto no sale de tu computadora y el diario se puede cifrar.</p></div>
-      <div><span class="n">iii.</span><h3>En español</h3><p>Corrección, estilo y plantillas pensadas para nuestro idioma, con sus tildes y su puntuación.</p></div>
-      <div><span class="n">iv.</span><h3>Sin prisa</h3><p>Metas amables que se apagan si quieres. Escribes a tu ritmo, no al de la app.</p></div>
-      <div><span class="n">v.</span><h3>Acompañado</h3><p>Tres compañeros junto a tu texto y una comunidad que escribe cada domingo. Escribir es solitario, pero aquí no estás solo.</p></div>
-    </div>
-  </div>
-</section>
-
-<div class="cinta" aria-hidden="true">
-  <div class="pausa"><img src="img/companeros/k_sleep0.png" width="32" height="30" alt=""><span>Hoy es sábado. Yoshi duerme, y la cinta también.</span></div>
-  <div class="fila"><span>novela</span><span>cuento</span><span>poema</span><span>tesis</span><span>guion</span><span>diario</span><span>ensayo</span><span>crónica</span><span>carta</span><span>microrrelato</span><span>columna</span><span>teatro</span><span>novela</span><span>cuento</span><span>poema</span><span>tesis</span><span>guion</span><span>diario</span><span>ensayo</span><span>crónica</span><span>carta</span><span>microrrelato</span><span>columna</span><span>teatro</span></div>
-  <div class="fila"><span>personajes</span><span>mapas</span><span>escenas</span><span>tramas</span><span>citas</span><span>hábitos</span><span>versiones</span><span>lugares</span><span>fichas</span><span>talleres</span><span>estilos</span><span>Misi</span><span>personajes</span><span>mapas</span><span>escenas</span><span>tramas</span><span>citas</span><span>hábitos</span><span>versiones</span><span>lugares</span><span>fichas</span><span>talleres</span><span>estilos</span><span>Misi</span></div>
+<div class="piso"></div>
+<div class="caminan" aria-hidden="true"><div class="cam d"></div><div class="cam m"></div>
+ <img class="px carro" src="img/d4/sp/objetos-lugares-carro.png" alt=""><img class="px yoshi-c" src="img/d4/sp/yoshi-poses-escondido-lado.png" alt=""><span class="globo">Yoshi sale cuando te detienes</span></div>
 </div>
 
-<section class="banda reto-dom" id="domingo-de-escritura">
-  <div class="envoltura reto">
-    <div class="reto-txt">
-      <span class="versal">Domingo de escritura</span>
-      <h2 style="margin-top:var(--s2)">Una <span class="borrador"><s>tarea</s><ins>línea</ins></span> cada domingo</h2><hr class="filete">
-      <p>Cada domingo propongo un reto corto en Instagram. No pide un texto perfecto: pide una línea tuya. Se contesta en los comentarios, y el lunes compartimos algunas respuestas con el nombre de quien las escribió y con su permiso.</p>
-      <ol class="reto-pasos">
-        <li><b>Domingo</b><span>Sale la consigna. Escribe tu línea en los comentarios.</span></li>
-        <li><b>Por la tarde</b><span>Te respondo, y Domingo da el ok aunque esté dormido.</span></li>
-        <li><b>Lunes</b><span>Algunas respuestas en historias, con tu nombre.</span></li>
-      </ol>
-    </div>
-    <figure class="libreta aparece" aria-live="polite">
-      <div class="libreta-cab"><span id="reto-semana">Este domingo</span><span id="reto-fecha"></span></div>
-      <p class="consigna" id="reto-consigna">Escribe la primera línea de la historia que nunca terminaste.</p>
-      <div class="libreta-renglones" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="libreta-pie"><img class="px" src="img/companeros/n_Domingo_sleep0.png" width="32" height="30" style="width:72px" alt="Domingo dormido, dando el ok."><span class="mano">el ok de Domingo llega aunque esté dormido</span></div>
-      <div class="acciones">
-        <a class="boton primario" href="https://www.instagram.com/domingo.app/" target="_blank" rel="noopener">Ir al reto en Instagram</a>
-        <a class="boton secundario" data-lite href="probar/">Escribirla en Domingo Lite</a>
-      </div>
-    </figure>
-  </div>
-</section>
+<section class="banda hoja"><div class="w" id="recorrido" data-s='[{&quot;id&quot;: &quot;escribir&quot;, &quot;n&quot;: &quot;Escribir&quot;, &quot;img&quot;: &quot;w-editor&quot;, &quot;alt&quot;: &quot;El editor de Domingo con la estructura y el inspector&quot;, &quot;h&quot;: [[&quot;Editor&quot;, &quot;Formato, comentarios al margen y marcas que viven sobre la palabra.&quot;], [&quot;Mesa&quot;, &quot;Corcho, Esquema y Carriles comparten lo que eliges.&quot;], [&quot;Comentarios&quot;, &quot;Notas atadas a un pasaje, sin ensuciar el texto.&quot;]]}, {&quot;id&quot;: &quot;mundo&quot;, &quot;n&quot;: &quot;Mundo&quot;, &quot;img&quot;: &quot;w-geografico&quot;, &quot;alt&quot;: &quot;Mapa del lugar de La casa del faro&quot;, &quot;h&quot;: [[&quot;Mapa del lugar&quot;, &quot;Terreno, treinta sellos ilustrados y rutas que salen de tus escenas.&quot;], [&quot;Relaciones&quot;, &quot;Lazos con tipo, fuerza, dirección y capítulo.&quot;], [&quot;Familia&quot;, &quot;El árbol en el año de la historia, con edades al día.&quot;]]}, {&quot;id&quot;: &quot;relato&quot;, &quot;n&quot;: &quot;Relato&quot;, &quot;img&quot;: &quot;w-tramas&quot;, &quot;alt&quot;: &quot;Tramas y tensión de La casa del faro&quot;, &quot;h&quot;: [[&quot;Tramas y tensión&quot;, &quot;La intensidad de cada escena y los hilos que abres, avanzas y cierras.&quot;], [&quot;Arcos de personaje&quot;, &quot;Qué quiere, qué necesita y cómo cambia.&quot;], [&quot;Ramas y variantes&quot;, &quot;Flashbacks, líneas paralelas y finales alternos.&quot;]]}, {&quot;id&quot;: &quot;revisar&quot;, &quot;n&quot;: &quot;Revisar&quot;, &quot;img&quot;: &quot;w-correccion&quot;, &quot;alt&quot;: &quot;Corrección con marcas en el texto&quot;, &quot;h&quot;: [[&quot;Corrección y Mis reglas&quot;, &quot;Un primer corrector en español con tus propias reglas.&quot;], [&quot;Estilo&quot;, &quot;Tus frases contra tu promedio, el ritmo por frase y la presencia de cada personaje.&quot;], [&quot;Nombres&quot;, &quot;Erratas y parecidos entre personajes que comparten escena.&quot;]]}, {&quot;id&quot;: &quot;estudio&quot;, &quot;n&quot;: &quot;Estudio&quot;, &quot;img&quot;: &quot;w-academico&quot;, &quot;alt&quot;: &quot;Modo académico con la tesis y las fichas&quot;, &quot;h&quot;: [[&quot;Modo estudio&quot;, &quot;Domingo para ensayos, tesis y trabajos académicos.&quot;], [&quot;PDF al lado&quot;, &quot;Subrayar crea ficha; arrastrar inserta la cita.&quot;], [&quot;Bibliografía&quot;, &quot;Guarda la fuente una vez y cita en APA, MLA o Chicago.&quot;]]}, {&quot;id&quot;: &quot;vida&quot;, &quot;n&quot;: &quot;Vida&quot;, &quot;img&quot;: &quot;w-diario&quot;, &quot;alt&quot;: &quot;Diario con ánimo y pregunta del día&quot;, &quot;h&quot;: [[&quot;Diario&quot;, &quot;Ánimo en la hoja, una pregunta al día y candado si lo quieres.&quot;], [&quot;Cuaderno&quot;, &quot;Semana, mes y año, conectados con tus metas y tu ánimo.&quot;], [&quot;Hábito y semana&quot;, &quot;Tu constancia mirada con amabilidad; descansar no rompe la racha.&quot;]]}]'>
+ <div class="dos"><h2>Así se escribe en Domingo</h2><p class="sub">Seis secciones, un solo archivo. Lo que antes vivía en cuadernos, carpetas y notas sueltas ahora tiene su lugar. Cambia de sección como en la app.</p></div>
+ <div class="seg" role="group" aria-label="Secciones de la app"></div>
+ <div class="recorrido"><div><ul></ul><div class="ver"><a class="enl" href="funciones/">Ver todo</a></div></div><div class="win "><img src="img/d4/w-editor.webp" alt="El editor de Domingo" width="1600" height="1000" loading=lazy decoding=async></div></div>
+</div></section>
 
-<section class="banda solo-novedades" style="padding-top:0">
-  <div class="envoltura duo">
-    <figure class="aparece"><div class="recorte"><img src="img/novedades/taller-leccion.webp" width="760" height="639" alt="Lección del Taller de poema: un gato maestro con birrete explica qué es un poema." loading="lazy"></div></figure>
-    <div><span class="versal">Nuevo en Domingo</span><h2 style="margin-top:var(--s2)">Llega Domingo <span class="sin-31">3.0</span><span class="solo-31">3.1</span></h2><hr class="filete">
-      <p>Talleres de escritura con su propio botón, un Cuaderno al estilo bullet journal, dieciséis páginas para el diario, convertir manuscritos de Word, PDF o Scrivener, publicar en tu blog y un Estudio más completo para tu tesis.</p>
-      <div class="acciones"><a class="boton primario" href="novedades/">Ver todo lo nuevo</a></div></div>
-  </div>
-</section>
+<section class="banda"><div class="w">
+ <div class="dos"><h2>Lo que puedes hacer aquí</h2><p class="sub">Un mapa con costa y bosque, un árbol de tres generaciones, un poema que se mide solo, una obra de teatro o un libro listo para imprimir. Todo sale de la misma app.</p></div>
+ <div class="obras"><figure class="obra o1"><img src="img/d4/obra/mapa.webp" alt="Un mapa, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un mapa</b><span>La casa del faro</span></figcaption></figure><figure class="obra o2"><img src="img/d4/obra/poema.webp" alt="Un poema medido, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un poema medido</b><span>Lo que quedó</span></figcaption></figure><figure class="obra o3"><img src="img/d4/obra/familia.webp" alt="Un árbol familiar, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un árbol familiar</b><span>La casa del faro</span></figcaption></figure><figure class="obra o4"><img src="img/d4/obra/guion.webp" alt="Una obra de teatro, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Una obra de teatro</b><span>La vida es sueño</span></figcaption></figure><figure class="obra o5"><img src="img/d4/obra/diario.webp" alt="Un diario, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un diario</b><span>Martes 22 de diciembre</span></figcaption></figure><figure class="obra o6"><img src="img/d4/obra/saga.webp" alt="Una saga en su estante, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Una saga en su estante</b><span>Don Quijote</span></figcaption></figure><figure class="obra o7"><img src="img/d4/obra/libro.webp" alt="Un libro listo, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un libro listo</b><span>Don Quijote</span></figcaption></figure><figure class="obra o8"><img src="img/d4/obra/corcho.webp" alt="Un reparto en el corcho, hecho en Domingo" loading="lazy" decoding="async"><figcaption><b>Un reparto en el corcho</b><span>Don Quijote</span></figcaption></figure></div>
+ <p class="muestra" style="margin-top:14px">Capturas reales de la app con los manuscritos de muestra que trae Domingo.</p>
+</div></section>
 
-<section class="banda papel">
-  <div class="envoltura">
-    <div class="cabeza">
-      <span class="versal">Recorre Domingo</span>
-      <h2>Todo lo que rodea al texto, en el mismo lugar</h2>
-      <hr class="filete">
-      <p>El manuscrito, los personajes, los mapas, la revisión, las fuentes y tu diario viven juntos y se conocen entre sí. Cada pestaña muestra una parte.</p>
-    </div>
-    <div class="indice">
-      <a data-inclina="6" href="funciones/"><div class="img"><img src="img/app/geografico.webp" width="1440" height="900" alt="" loading="lazy"></div><div class="txt"><span>Funciones</span><h3>Todo tu oficio en uno</h3><p>Escribir, Mundo, Relato, Revisar, Estudio, Vida y Publicar, con talleres, mapas y tu Cuaderno.</p></div></a>
-      <a data-inclina="6" href="estilos/"><div class="img"><img src="img/estilos/editor-bohemio-claro.webp" width="1440" height="900" alt="" loading="lazy"></div><div class="txt"><span>Estilos</span><h3>Diez estilos, tres tonos</h3><p>De Clásico a Bauhaus, cada uno en claro, sepia y oscuro. Treinta formas de ver tu estudio.</p></div></a>
-      <a data-inclina="6" href="companeros/"><div class="img pix"><img class="px" src="img/companeros/n_Misifu_sit0.png" width="32" height="30" style="width:96px" alt="" loading="lazy"><img class="px" src="img/companeros/n_Domingo_sit0.png" width="96" height="90" style="width:90px" alt="" loading="lazy"><img class="px" src="img/companeros/k_sit0.png" width="32" height="30" style="width:72px" alt="" loading="lazy"></div><div class="txt"><span>Compañeros</span><h3>Misi, Domingo y Yoshi</h3><p>Un gato de píxeles que come, juega y duerme junto a tu texto. Y Yoshi, el tímido, que solo sale cuando te detienes.</p></div></a>
-    </div>
-  </div>
-</section>
+<section class="vestir" data-e='[{&quot;id&quot;: &quot;clasico&quot;, &quot;n&quot;: &quot;Clásico&quot;, &quot;de&quot;: &quot;de la novelista de oficio&quot;, &quot;fil&quot;: &quot;Constancia. Una meta al día, una escena a la vez.&quot;, &quot;bg&quot;: &quot;#ECE6DA&quot;, &quot;cd&quot;: &quot;#FFFDF8&quot;, &quot;ink&quot;: &quot;#25211C&quot;, &quot;ac&quot;: &quot;#2E5E55&quot;, &quot;fh&quot;: &quot;&#x27;Source Serif 4&#x27;,serif&quot;, &quot;fhw&quot;: 400}, {&quot;id&quot;: &quot;wabi&quot;, &quot;n&quot;: &quot;Wabi Sabi&quot;, &quot;de&quot;: &quot;del poeta que reescribe&quot;, &quot;fil&quot;: &quot;Nada se borra. Lo reparado es parte de la obra.&quot;, &quot;bg&quot;: &quot;#E9E3D7&quot;, &quot;cd&quot;: &quot;#F6F2EA&quot;, &quot;ink&quot;: &quot;#2B2722&quot;, &quot;ac&quot;: &quot;#5B5345&quot;, &quot;fh&quot;: &quot;&#x27;Lora&#x27;,serif&quot;, &quot;fhw&quot;: 400}, {&quot;id&quot;: &quot;japandi&quot;, &quot;n&quot;: &quot;Japandi&quot;, &quot;de&quot;: &quot;de la cuentista del foco&quot;, &quot;fil&quot;: &quot;Una cosa a la vez.&quot;, &quot;bg&quot;: &quot;#EEEAE3&quot;, &quot;cd&quot;: &quot;#FBFAF7&quot;, &quot;ink&quot;: &quot;#262421&quot;, &quot;ac&quot;: &quot;#3D3A35&quot;, &quot;fh&quot;: &quot;&#x27;Crimson Pro&#x27;,serif&quot;, &quot;fhw&quot;: 600}, {&quot;id&quot;: &quot;midcentury&quot;, &quot;n&quot;: &quot;Mid-Century&quot;, &quot;de&quot;: &quot;del guionista productivo&quot;, &quot;fil&quot;: &quot;El oficio es ritmo.&quot;, &quot;bg&quot;: &quot;#EFE6D3&quot;, &quot;cd&quot;: &quot;#FFFAF0&quot;, &quot;ink&quot;: &quot;#2A211A&quot;, &quot;ac&quot;: &quot;#1F6F6B&quot;, &quot;fh&quot;: &quot;&#x27;Outfit&#x27;,sans-serif&quot;, &quot;fhw&quot;: 700}, {&quot;id&quot;: &quot;boceto&quot;, &quot;n&quot;: &quot;Boceto conceptual&quot;, &quot;de&quot;: &quot;de la constructora de mundos&quot;, &quot;fil&quot;: &quot;Primero se piensa dibujando.&quot;, &quot;bg&quot;: &quot;#F2F0EB&quot;, &quot;cd&quot;: &quot;#FFFFFD&quot;, &quot;ink&quot;: &quot;#2D2D2B&quot;, &quot;ac&quot;: &quot;#35588F&quot;, &quot;fh&quot;: &quot;&#x27;IBM Plex Serif&#x27;,serif&quot;, &quot;fhw&quot;: 600}, {&quot;id&quot;: &quot;bohemio&quot;, &quot;n&quot;: &quot;Bohemio&quot;, &quot;de&quot;: &quot;del coleccionista de sagas&quot;, &quot;fil&quot;: &quot;Se escribe rodeado de lo que inspira.&quot;, &quot;bg&quot;: &quot;#EDE2D2&quot;, &quot;cd&quot;: &quot;#FCF6EC&quot;, &quot;ink&quot;: &quot;#2E211B&quot;, &quot;ac&quot;: &quot;#9F4929&quot;, &quot;fh&quot;: &quot;&#x27;Young Serif&#x27;,serif&quot;, &quot;fhw&quot;: 400}, {&quot;id&quot;: &quot;imprenta&quot;, &quot;n&quot;: &quot;Imprenta&quot;, &quot;de&quot;: &quot;de la editora&quot;, &quot;fil&quot;: &quot;Un texto existe cuando se publica.&quot;, &quot;bg&quot;: &quot;#E9E6DF&quot;, &quot;cd&quot;: &quot;#FBF9F4&quot;, &quot;ink&quot;: &quot;#141414&quot;, &quot;ac&quot;: &quot;#141414&quot;, &quot;fh&quot;: &quot;&#x27;Gloock&#x27;,serif&quot;, &quot;fhw&quot;: 400}, {&quot;id&quot;: &quot;acanthus&quot;, &quot;n&quot;: &quot;Acanthus&quot;, &quot;de&quot;: &quot;del historiador&quot;, &quot;fil&quot;: &quot;Se documenta antes de narrar.&quot;, &quot;bg&quot;: &quot;#E6DFD1&quot;, &quot;cd&quot;: &quot;#FBF7EE&quot;, &quot;ink&quot;: &quot;#24190F&quot;, &quot;ac&quot;: &quot;#6E1F2B&quot;, &quot;fh&quot;: &quot;&#x27;Cinzel&#x27;,serif&quot;, &quot;fhw&quot;: 500}, {&quot;id&quot;: &quot;aurora&quot;, &quot;n&quot;: &quot;Aurora&quot;, &quot;de&quot;: &quot;de la escritora nocturna&quot;, &quot;fil&quot;: &quot;Nada debe sacarte del flujo.&quot;, &quot;bg&quot;: &quot;#0F1424&quot;, &quot;cd&quot;: &quot;#1A2036&quot;, &quot;ink&quot;: &quot;#E9E7F1&quot;, &quot;ac&quot;: &quot;#8CC5B8&quot;, &quot;fh&quot;: &quot;&#x27;Outfit&#x27;,sans-serif&quot;, &quot;fhw&quot;: 300}, {&quot;id&quot;: &quot;bauhaus&quot;, &quot;n&quot;: &quot;Bauhaus&quot;, &quot;de&quot;: &quot;de la investigadora&quot;, &quot;fil&quot;: &quot;La forma sigue a la función.&quot;, &quot;bg&quot;: &quot;#EFEBE3&quot;, &quot;cd&quot;: &quot;#FFFFFF&quot;, &quot;ink&quot;: &quot;#111111&quot;, &quot;ac&quot;: &quot;#1E4FB5&quot;, &quot;fh&quot;: &quot;&#x27;Outfit&#x27;,sans-serif&quot;, &quot;fhw&quot;: 800}]' aria-label="Estudios"><div class="w cuerpo">
+ <div><p class="quien"><b>Clásico</b>, el estudio de la novelista de oficio</p>
+  <h2>Elige el estudio que se parece a ti</h2><p class="fil">Constancia. Una meta al día, una escena a la vez.</p>
+  <p style="max-width:30em;opacity:.85">Diez estudios, cada uno con la manera de escribir de una persona. No solo cambia el color: cambia la forma de las herramientas. Toca uno.</p>
+  <div class="acc" style="margin-top:22px"><a class="btn p ver-estudio" href="estudios/">Conocer los diez estudios</a></div></div>
+ <div class="pant"><div class="win "><img src="img/d4/e-clasico.webp" alt="Domingo en el estudio Clásico" width="1600" height="1000" loading=lazy decoding=async></div></div>
+</div><div class="w"><div class="dial" role="group" aria-label="Elige un estudio"></div></div></section>
 
-<section class="banda">
-  <div class="envoltura">
-    <div class="mosaico">
-      <figure class="principal aparece"><div class="ventana " data-inclina="3"><div class="franja"><i></i><i></i><i></i></div><img src="img/app/tiempo.webp" width="1440" height="900" alt="Línea de tiempo de una novela en estilo Imprenta, con los hechos de cada personaje." loading="lazy"></div>
-        <figcaption><b>Línea de tiempo.</b> Los hechos de tu historia en orden, enlazados a las escenas donde ocurren.</figcaption></figure>
-      <div class="lado">
-        <figure class="aparece"><div class="ventana " data-inclina="3"><div class="franja"><i></i><i></i><i></i></div><img src="img/app/familia.webp" width="1440" height="900" alt="Árbol familiar en estilo Wabi Sabi." loading="lazy"></div><figcaption><b>Árbol familiar.</b> Generaciones, parejas e hijos.</figcaption></figure>
-        <figure class="aparece"><div class="ventana " data-inclina="3"><div class="franja"><i></i><i></i><i></i></div><img src="img/app/diario.webp" width="1440" height="900" alt="Entrada de diario en estilo Imprenta sepia." loading="lazy"></div><figcaption><b>Diario.</b> Privado y con contraseña si quieres.</figcaption></figure>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="banda pan"><div class="w">
+ <div class="dos"><h2>Nunca escribes solo</h2><p class="sub">Tres compañeros hechos en pixel art a partir de los animales de Emilio. Caminan por la orilla de la pantalla, nunca tapan tu texto y cada uno premia una forma distinta de escribir.</p></div>
+ <div class="tres">
+  <article class="comp"><div class="foto" style="background-image:url(img/domingo-2.webp)"><img class="px " src="img/d4/sp/domingo-poses-sentado.png" alt="Domingo en pixel art" style="width:58px"></div><div class="tx"><h3>Domingo</h3><p class="rol">el editor en jefe</p><p>Celebra aunque no esté perfecto. Llega con el tiempo, si sigues volviendo.</p></div></article>
+  <article class="comp"><div class="foto" style="background:#E2D2BA"><img class="real" src="img/d4/misi-real.webp" alt="Misi, el gato de Emilio" loading="lazy"><img class="px " src="img/d4/sp/misi-poses-sentado.png" alt="Misi en pixel art" style="width:94px"></div><div class="tx"><h3>Misi</h3><p class="rol">estricto pero justo</p><p>Te mira escribir, se viste, come lo que le das y te invita a parar cuando hace falta.</p></div></article>
+  <article class="comp"><div class="foto" style="background:#D5D8C6"><img class="real" src="img/d4/yoshi-real.webp" alt="Yoshi, el gatito de Emilio" loading="lazy"><img class="px " src="img/d4/sp/yoshi-poses-sentado.png" alt="Yoshi en pixel art" style="width:44px"></div><div class="tx"><h3>Yoshi</h3><p class="rol">el tímido</p><p>Sale de su carro solo si dejas todo quieto. Escribir también es detenerse.</p></div></article>
+ </div>
+ <p style="margin-top:28px"><a class="enl" href="companeros/">Conocer a los tres</a></p>
+</div></section>
 
-<section class="banda papel">
-  <div class="envoltura duo">
-    <div><span class="versal">¿Empiezas a escribir?</span><h2 style="margin-top:var(--s2)">Talleres para aprender a escribir</h2><hr class="filete">
-      <p>Seis talleres cortos por formato, poema, microrrelato, carta, crónica personal, columna y diario, y tu primer cuento en cinco sesiones. Un gato maestro con birrete te explica las técnicas y te propone escribir sobre tu propia vida.</p>
-      <p class="chico">Cada taller crea un manuscrito tuyo que se conserva y recuerda dónde te quedaste.</p>
-      <div class="acciones"><a class="boton primario" href="funciones/#talleres">Ver los talleres</a></div></div>
-    <figure class="aparece"><div class="recorte" data-inclina="3"><img src="img/novedades/taller-formatos.webp" width="1000" height="600" alt="Menú de talleres de escritura de Domingo 3.0." loading="lazy"></div><figcaption><b>✎ Talleres.</b> Un formato a la vez, o la historia completa.</figcaption></figure>
-  </div>
-</section>
+<section class="banda hoja" id="domingo-de-escritura"><div class="w reto">
+ <div><h2>Una línea cada domingo</h2>
+  <p class="sub" style="margin-top:16px">Cada domingo propongo un reto corto en Instagram. No pide un texto perfecto: pide una línea tuya. El lunes compartimos algunas respuestas con el nombre de quien las escribió, si lo permite.</p>
+  <ol class="reto-pasos"><li><b>Domingo</b><span>Sale la consigna. Escribe tu línea en los comentarios.</span></li><li><b>Por la tarde</b><span>Te respondo, y Domingo da el ok aunque esté dormido.</span></li><li><b>Lunes</b><span>Algunas respuestas en historias, con tu nombre.</span></li></ol></div>
+ <figure class="libreta" aria-live="polite"><div class="libreta-cab"><b id="reto-semana">Este domingo</b><span id="reto-fecha"></span></div>
+  <p class="consigna" id="reto-consigna">Escribe la primera línea de la historia que nunca terminaste.</p>
+  <div class="renglones" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="acc"><a class="btn p" href="https://www.instagram.com/domingo.app/" rel="noopener">Ir al reto en Instagram</a><a class="btn s" data-lite href="lite/">Escribirla en Domingo Lite</a></div></figure>
+</div></section>
 
-<section class="banda verde">
-  <div class="envoltura cita">
-    <figure class="marco-foto aparece" data-par="0.06"><img src="img/domingo-4.webp" width="720" height="960" alt="Retrato de Domingo, el chihuahua, con las orejas levantadas." loading="lazy"><figcaption>el editor en jefe</figcaption></figure>
-    <div>
-      <span class="versal">¿Por qué Domingo?</span>
-      <blockquote style="margin-top:var(--s3)">Quería un lugar para escribir con la calma de un domingo: sin prisa, sin ruido y con alguien que te acompañe. Por eso la app lleva el nombre de mi perro.</blockquote>
-      <div class="firma">Emilio Saldaña</div>
-      <div class="acciones"><a class="boton claro" href="historia/">Conoce la historia</a></div>
-    </div>
+<section class="banda pan" id="precio"><div class="w precio">
+ <div><h2>Pruébala completa, quédatela para siempre</h2>
+  <p class="sub" style="margin-top:16px">Catorce días con todas las herramientas, sin cuenta ni tarjeta. Si te quedas, pagas una vez y es tuya en dos computadoras.</p>
+  <div class="dudas">
+   <div><b>¿Y al terminar la prueba?</b><span>Tus manuscritos siguen ahí para abrir, leer y exportar.</span></div>
+   <div><b>¿Necesito internet?</b><span>No. Domingo funciona sin conexión.</span></div>
+   <div><b>¿Mis textos son míos?</b><span>Sí. Viven en tu computadora, en un archivo .mingo que tú guardas.</span></div>
+   <div><b>¿Hay Linux o iPad?</b><span>Por ahora es para Mac y Windows. Sin instalar nada, prueba Domingo Lite.</span></div>
   </div>
-</section>
-
+  <p style="margin-top:24px"><a class="enl" href="preguntas/">Más preguntas</a></p></div>
+ <div class="tarjeta"><div class="num">$<span data-precio>499</span><small>MXN, pago único</small></div>
+  <ul><li>Mac y Windows</li><li>Licencia para dos computadoras</li><li>Catorce días gratis con todo</li><li>Sin suscripción ni cuenta</li></ul>
+  <div class="acc"><a class="btn p" href="precio/#descargas">Descargar gratis</a><a class="btn s" data-cta data-fijo href="precio/">Comprar</a></div></div>
+</div></section>
 </main>
-<footer>
-  <div class="envoltura">
-    <div>
-      <a class="marca" href="./"><img src="img/logo-crema.png" alt="" width="44" height="28">Domingo</a>
-      <p>Un estudio de escritura en español para macOS y Windows. Hecho en Monterrey por Emilio Saldaña · © <span id="anio">2026</span></p>
-    </div>
-    <nav aria-label="Pie">
-      <a href="">Inicio</a><a href="lite/">Domingo Lite</a><a href="funciones/">Funciones</a><a href="estilos/">Estilos</a><a href="companeros/">Compañeros</a><a href="historia/">Historia</a><a href="precio/">Precio</a><a href="preguntas/">Preguntas</a><a href="guia/">Instructivo</a>
-      <a class="solo-novedades" href="novedades/">Novedades</a>
-      <a href="instalar/">Cómo instalar</a>
-      <a href="probar/">Domingo Lite</a>
-      <a href="https://www.instagram.com/domingo.app/" target="_blank" rel="noopener">Instagram</a>
-      <a href="mailto:contacto@domingo-app.com.mx">Correo</a>
-      <a href="https://github.com/emiliosalmen/domingo-descargas/releases" target="_blank" rel="noopener">Versiones</a>
-    </nav>
-    <details>
-      <summary>Privacidad</summary>
-      <p>Este sitio no usa cookies propias, formularios ni herramientas de rastreo. Si me escribes por correo, uso tu dirección solo para responderte. Los pagos los procesa Polar en una ventana segura que se abre sobre esta página; Polar recibe los datos necesarios para cobrar y enviarte tu licencia, y puede usar cookies propias durante el pago. La app Domingo no envía tus textos a ningún servidor.</p>
-    </details>
-  </div>
-</footer>
-<div class="aviso" id="aviso" role="status"></div>
-<dialog class="pop-nov" id="pop-nov" aria-labelledby="pop-nov-t">
-  <div class="pop-img"><img src="img/novedades/taller-leccion.webp" width="760" height="639" alt="Lección del Taller de poema en Domingo 3.0." loading="lazy"></div>
-  <div class="pop-txt">
-    <span class="versal">Ya disponible</span>
-    <h2 id="pop-nov-t">Llega Domingo <span class="sin-31">3.0</span><span class="solo-31">3.1</span></h2>
-    <p>Talleres de escritura con su propio botón, un Cuaderno al estilo bullet journal, dieciséis páginas para el diario, convertir de Word, PDF o Scrivener, publicar en tu blog y un Estudio más completo.</p>
-    <p class="solo-31" style="color:var(--terra)">Y en la 3.1: exporta tu diario a un PDF con diseño, escucha música mientras escribes y corrige con marcas de color.</p>
-    <p class="chico">Si ya tienes Domingo, la actualización es gratis. La app te avisa.</p>
-    <div class="acciones"><a class="boton primario" href="novedades/">Ver lo nuevo</a><button class="boton secundario" type="button" data-cerrar>Ahora no</button></div>
-  </div>
-  <button class="pop-x" type="button" data-cerrar aria-label="Cerrar">×</button>
-</dialog>
-<script src="js/sitio.js"></script>
-<script src="js/movimiento.js"></script>
-<script>
-/* Enlaces antiguos de una sola página: la app y Domingo Lite abren #descargas y #precio */
-(function(){var m={"#descargas":"precio/#descargas","#descargar":"precio/#descargas","#precio":"precio/","#probar":"lite/","#lite":"lite/","#novedades":"novedades/","#funciones":"funciones/","#estilos":"estilos/","#para-quien":"funciones/","#domingo":"historia/","#creador":"historia/#emilio","#convocatoria":"historia/#convocatoria","#preguntas":"preguntas/","#contacto":"preguntas/#contacto"};var d=m[location.hash];if(d)location.replace(d);})();
-</script>
-<script src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js" defer data-auto-init></script>
+
+<section class="cierre"><div class="w"><img src="img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Esta noche, escribe una línea</h2><p>Abre Domingo, elige tu estudio y empieza por donde quieras.</p>
+<div class="acc"><a class="btn p" href="precio/#descargas">Descargar gratis</a><a class="btn g" data-lite href="lite/">Probar en el navegador</a></div></div></section>
+
+<dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
+ <div class="im"><img src="img/d4/e-imprenta-escaleta.webp" alt="Domingo 4.0 en el estudio Imprenta" loading="lazy"></div>
+ <div class="tx"><h2 id="pop-t">Llega Domingo 4.0</h2><p class="sub">Diez estudios que cambian la forma de las herramientas, un mapa del lugar que se dibuja solo, relaciones y familias en el tiempo de tu historia y tres compañeros nuevos en pixel art. Si ya tienes Domingo, es gratis.</p>
+ <div class="acc" style="margin-top:18px"><a class="btn p" href="novedades/">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>
+<footer class="pie"><div class="w"><div><a class="marca" href=""><img src="img/d4/logo-pelaje.png" alt="" width="42" height="26">Domingo</a><p class="lema">Escribe como si fuera domingo</p><p>Un estudio de escritura en español para Mac y Windows, hecho en Monterrey por Emilio Saldaña.</p></div><div><h4>La app</h4><ul><li><a href="funciones/">Funciones</a></li><li><a href="estudios/">Estudios</a></li><li><a href="companeros/">Compañeros</a></li><li><a href="novedades/">Lo nuevo en 4.0</a></li><li><a href="guia/">Instructivo</a></li></ul></div><div><h4>Empezar</h4><ul><li><a href="precio/#descargas">Descargar</a></li><li><a href="lite/">Domingo Lite</a></li><li><a href="instalar/">Cómo instalar</a></li><li><a href="precio/">Precio</a></li></ul></div><div><h4>Domingo</h4><ul><li><a href="historia/">Historia</a></li><li><a href="historia/#convocatoria">Convocatoria</a></li><li><a href="preguntas/">Preguntas</a></li><li><a href="preguntas/#contacto">Contacto</a></li><li><a href="https://www.instagram.com/domingo.app/" rel="noopener">Instagram</a></li></ul></div><div class="final"><span>© <span id="anio">2026</span> Domingo · domingo-app.com.mx</span><span>contacto@domingo-app.com.mx</span></div></div></footer>
+<script src="js/d4.js"></script>
 </body>
 </html>

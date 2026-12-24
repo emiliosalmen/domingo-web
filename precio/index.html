@@ -1,133 +1,47 @@
-<!DOCTYPE html>
-<html lang="es-MX" data-raiz="../">
+<!doctype html>
+<html lang="es" data-raiz="../">
 <head>
 <meta charset="utf-8">
-<script src="../prueba.js"></script>
-<script src="../novedades.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Precio y descargas · Domingo</title>
-<meta name="description" content="Domingo cuesta $499 MXN, pago único, con 14 días de prueba gratis. Descarga para macOS y Windows o usa Domingo Lite en tu navegador.">
+<title>Precio y descarga · Domingo</title>
+<meta name="description" content="Domingo cuesta $499 MXN, pago único, para dos computadoras. Descárgalo gratis y úsalo 14 días con todo.">
 <link rel="canonical" href="https://domingo-app.com.mx/precio/">
-<link rel="icon" type="image/png" sizes="32x32" href="../img/icono-32.png">
-<link rel="icon" type="image/png" sizes="512x512" href="../img/icono-512.png">
-<link rel="apple-touch-icon" href="../img/icono-180.png">
-<meta name="theme-color" content="#F8F3E4">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_MX">
-<meta property="og:site_name" content="Domingo">
-<meta property="og:title" content="Precio y descargas · Domingo">
-<meta property="og:description" content="Domingo cuesta $499 MXN, pago único, con 14 días de prueba gratis. Descarga para macOS y Windows o usa Domingo Lite en tu navegador.">
-<meta property="og:url" content="https://domingo-app.com.mx/precio/">
-<meta property="og:image" content="https://domingo-app.com.mx/img/og/precio.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<link rel="icon" href="../img/icono-domingo.png"><link rel="apple-touch-icon" href="../img/icono-180.png">
+<meta name="theme-color" content="#ECE6DA">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Domingo">
+<meta property="og:title" content="Precio y descarga · Domingo"><meta property="og:description" content="Domingo cuesta $499 MXN, pago único, para dos computadoras. Descárgalo gratis y úsalo 14 días con todo.">
+<meta property="og:url" content="https://domingo-app.com.mx/precio/"><meta property="og:image" content="https://domingo-app.com.mx/img/og/precio.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/sitio.css">
-<link rel="stylesheet" href="../css/movimiento.css">
-
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..600&family=Outfit:wght@300;400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/d4.css">
+<script src="../novedades.js"></script>
+<script defer data-auto-init src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js"></script>
 </head>
 <body>
-<div class="aviso-conv"><div class="envoltura"><b>Convocatoria</b><span><span class="largo">Busco 5 escritores para usar Domingo dos semanas y platicar conmigo.</span><span class="corto">Busco 5 escritores.</span></span><a href="../historia/#convocatoria"><span class="largo">Ver cómo participar</span><span class="corto">Participar</span></a></div></div>
-<header class="barra">
-  <div class="envoltura">
-    <a class="marca" href="../" aria-label="Domingo, inicio"><img src="../img/logo.png" alt="" width="46" height="29">Domingo</a>
-    <nav class="pestanas" id="pestanas" aria-label="Secciones"><a href="../">Inicio</a><a href="../lite/">Domingo Lite<span class=gratis>gratis</span></a><a href="../funciones/">Funciones</a><a href="../estilos/">Estilos</a><a href="../companeros/">Compañeros</a><a href="../historia/">Historia</a><a href="../precio/" aria-current="page">Precio</a><a href="../preguntas/">Preguntas</a><a href="../guia/">Instructivo</a></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="pestanas"><i></i><span>Menú</span></button>
-    <a class="boton primario solo-prueba" href="../precio/#descargas">Descargar<span class="cta-largo"> gratis</span></a>
-    <a class="boton primario sin-prueba" data-cta data-fijo href="../precio/">Comprar</a>
-  </div>
-</header>
-<main>
-<section class="portadilla"><div class="envoltura">
-  <div class="cap"><span class="versal">Precio</span><span class="num">Capítulo v</span></div>
-  <h1>Un solo pago. Sin suscripción.</h1>
-  <p class="entrada">Pruébala 14 días con todo, sin cuenta ni tarjeta. Si te quedas, compras una licencia y es tuya: sin cuotas mensuales y sin fecha de caducidad.</p>
-</div></section><section class="banda" id="precio" style="padding-top:0"><div class="envoltura">
-  <div class="precio aparece">
-    <div class="izq">
-      <span class="versal">Licencia de por vida</span>
-      <div style="margin-top:var(--s2)"><span class="tachado" id="precio-antes" hidden>$499</span><span class="cifra">$<span id="precio-num">499</span><small>MXN</small></span></div>
-      <p class="chico" id="precio-texto" style="margin-top:var(--s1)">Pago único, licencia de por vida.</p>
-      <ul class="lista">
-        <li class="solo-prueba">14 días gratis con todo</li><li>Licencia para 2 equipos</li><li>macOS y Windows</li>
-        <li>Todas las herramientas</li><li>Funciona sin conexión</li><li>Reembolso en 14 días</li></ul>
-      <div class="acciones"><a class="boton primario" data-cta id="boton-comprar" href="#">Comprar</a>
-        <a class="boton secundario solo-prueba" href="#descargas">Primero, probar gratis</a></div>
-      <p class="chico" id="nota-pago" style="margin-top:var(--s2)">El pago se abre en una ventana segura de Polar sobre esta página. Recibes tu clave de licencia por correo.</p>
-    </div>
-    <div class="der">
-      <span class="versal">Preventa</span>
-      <h3 style="font-size:32px;margin:var(--s2) 0" id="preventa-titulo">Extendida hasta el 30 de noviembre</h3>
-      <p id="preventa-texto"></p>
-      <div id="preventa-codigo"><button class="codigo" id="codigo" type="button" title="Copiar código">MANGO</button>
-        <p class="chico">No tienes que escribirlo: se aplica solo al pagar.</p>
-        <p class="mano" style="margin-top:var(--s2)">El Mango es el botón de inspiración de la app. Por eso el código.</p></div>
-    </div>
-  </div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra"><div class="w"><a class="marca" href="../" aria-label="Domingo, inicio"><img src="../img/d4/logo-tinta.png" alt="" width="42" height="26">Domingo</a><nav class="pestanas" aria-label="Secciones"><a href="../funciones/">Funciones</a><a href="../estudios/">Estudios</a><a href="../companeros/">Compañeros</a><a href="../lite/">Lite<span class=gratis>gratis</span></a><a href="../precio/" aria-current="page">Precio</a><a href="../guia/">Instructivo</a></nav><button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span></button><a class="btn p" href="../precio/#descargas">Descargar<span class="largo">&nbsp;gratis</span></a></div></header><main id="contenido">
+<section class="w cab"><h1>Una vez, y es tuya</h1><p class="sub">Descarga Domingo y úsalo catorce días con todo, sin cuenta ni tarjeta. Si te quedas, la licencia es tuya en dos computadoras, sin suscripción.</p></section>
+<section class="w precio" style="padding-bottom:90px">
+ <ol class="pasos" style="grid-template-columns:1fr;gap:12px"><li><b>Descarga gratis</b><span>Instala en Mac o Windows. La prueba empieza sola la primera vez que abres Domingo.</span></li><li><b>Escribe catorce días</b><span>Con todas las herramientas, los diez estudios y los compañeros.</span></li><li><b>Compra tu licencia</b><span>La clave llega por correo; la pegas en la app y sigues donde ibas. Si no compras, tus textos siguen abiertos para leer y exportar.</span></li></ol>
+ <div class="tarjeta"><div class="num">$<span data-precio>499</span><small>MXN, pago único</small></div>
+  <ul><li>IVA incluido</li><li>Actualizaciones incluidas, como la 4.0</li><li>Mac y Windows, para dos computadoras</li><li>Funciona sin conexión</li><li>Reembolso en 14 días si no te gusta</li></ul>
+  <div class="acc"><a class="btn p" data-cta data-fijo href="#">Comprar Domingo</a><a class="btn s" href="#descargas">Primero probar</a></div></div>
+</section>
+<section class="banda hoja" id="descargas"><div class="w">
+ <div class="dos"><h2>Descargar Domingo</h2><p class="sub">Descárgala gratis y úsala catorce días. Al terminar, tus manuscritos siguen ahí para leer y exportar; para seguir escribiendo, compra tu licencia.</p></div>
+ <div class="descargas"><a class="descarga" id="descarga-mac" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><div><b>Para Mac</b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.4 4.5v7H3zM11.4 4.3 21 3v8.5h-9.6zM3 12.5h7.4v7L3 18.5zM11.4 12.5H21V21l-9.6-1.3z"/></svg><div><b>Para Windows</b><span>Windows 10 u 11 de 64 bits</span></div></a></div>
+ <p style="margin-top:20px" class="chica">¿Primera vez? La <a class="enl" href="../instalar/">guía de instalación</a> explica el aviso de Mac y el de Windows. Sin instalar nada, prueba <a class="enl" data-lite href="../lite/">Domingo Lite</a>.</p>
 </div></section>
-<section class="banda papel" id="descargas"><div class="envoltura">
-  <div class="cabeza"><span class="versal">Descargar</span><h2 style="margin-top:var(--s2)">Instala Domingo</h2><hr class="filete"><p id="descarga-intro">Elige tu sistema.</p></div>
-  <div class="descargas">
-    <div class="descarga" data-inclina="4"><svg class="so" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><h3>macOS</h3><p>macOS 11 o posterior. Universal, para Apple Silicon e Intel. Instalador .dmg.</p><a class="boton primario" id="descarga-mac" href="#" aria-disabled="true">Descargar para Mac</a></div>
-    <div class="descarga" data-inclina="4"><svg class="so" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10 4v7.3H3V5.1zm0 13.8 7 1.1v-7.2H3v6.1zm8 1.3 10 1.5v-8.8H11v7.3zM11 3.8V11h10V2.3L11 3.8z"/></svg><h3>Windows</h3><p>Windows 10 u 11 de 64 bits. Instalador .exe.</p><a class="boton primario" id="descarga-win" href="#" aria-disabled="true">Descargar para Windows</a></div>
-  </div>
-  <ol class="pasos solo-prueba">
-    <li>Descarga e instala Domingo en tu Mac o tu PC.</li>
-    <li>Escribe 14 días con todas las herramientas, sin cuenta ni tarjeta.</li>
-    <li>Si te quedas, compra tu licencia y pega la clave en la app.</li></ol>
-  <ol class="pasos sin-prueba">
-    <li>Compra tu licencia y revisa tu correo: ahí llega la clave.</li>
-    <li>Descarga e instala Domingo en tu Mac o tu PC.</li>
-    <li>Abre la app, pega tu clave y empieza a escribir.</li></ol>
-  <p class="chico" style="margin-top:var(--s5)"><a href="../instalar/">¿Cómo instalo Domingo?</a> Los pasos con imágenes, incluidos los avisos de seguridad de la primera vez. ¿Buscas una versión anterior? Están en la <a href="https://github.com/emiliosalmen/domingo-descargas/releases" target="_blank" rel="noopener">página de versiones</a>.</p>
-</div></section>
-<section class="banda verde"><div class="envoltura duo">
-  <div><span class="versal">¿Sin instalar nada?</span><h2 style="margin-top:var(--s2)">Domingo Lite es gratis, siempre</h2><hr class="filete">
-    <p>Una versión de Domingo que se usa en el navegador, sin cuenta y sin fecha de vencimiento. Lo que escribes se guarda como .mingo y abre en la app completa cuando la compres.</p>
-    <div class="acciones"><a class="boton claro" data-lite href="../probar/">Abrir Domingo Lite</a><a class="boton secundario" style="color:var(--crema);border-color:var(--crema)" href="../lite/">Qué incluye</a></div></div>
-  <figure class="aparece"><div class="ventana " data-inclina="3"><div class="franja"><i></i><i></i><i></i></div><img src="../img/app/lite-editor.webp" width="1440" height="900" alt="Domingo Lite con un manuscrito abierto en estilo Wabi Sabi sepia." loading="lazy"></div><figcaption><b>Domingo Lite</b>, en Wabi Sabi sepia.</figcaption></figure>
-</div></section>
+<section class="banda"><div class="w"><h2 style="margin-bottom:10px">Antes de comprar</h2>
+ <div class="dudas">
+  <div><b>¿Es una suscripción?</b><span>No. Pagas una vez y la licencia no caduca.</span></div>
+  <div><b>¿En cuántas computadoras?</b><span>Dos, aunque una sea Mac y otra Windows. Puedes liberar una desde Configuración.</span></div>
+  <div><b>¿Mis textos son míos?</b><span>Sí. Viven en tu computadora, en archivos .mingo que tú guardas.</span></div>
+  <div><b>¿Y si no me gusta?</b><span>Tienes 14 días para pedir tu reembolso, sin preguntas.</span></div>
+ </div><p style="margin-top:26px"><a class="enl" href="../preguntas/">Todas las preguntas</a></p></div></section>
 </main>
-<footer>
-  <div class="envoltura">
-    <div>
-      <a class="marca" href="../"><img src="../img/logo-crema.png" alt="" width="44" height="28">Domingo</a>
-      <p>Un estudio de escritura en español para macOS y Windows. Hecho en Monterrey por Emilio Saldaña · © <span id="anio">2026</span></p>
-    </div>
-    <nav aria-label="Pie">
-      <a href="../">Inicio</a><a href="../lite/">Domingo Lite</a><a href="../funciones/">Funciones</a><a href="../estilos/">Estilos</a><a href="../companeros/">Compañeros</a><a href="../historia/">Historia</a><a href="../precio/">Precio</a><a href="../preguntas/">Preguntas</a><a href="../guia/">Instructivo</a>
-      <a class="solo-novedades" href="../novedades/">Novedades</a>
-      <a href="../instalar/">Cómo instalar</a>
-      <a href="../probar/">Domingo Lite</a>
-      <a href="https://www.instagram.com/domingo.app/" target="_blank" rel="noopener">Instagram</a>
-      <a href="mailto:contacto@domingo-app.com.mx">Correo</a>
-      <a href="https://github.com/emiliosalmen/domingo-descargas/releases" target="_blank" rel="noopener">Versiones</a>
-    </nav>
-    <details>
-      <summary>Privacidad</summary>
-      <p>Este sitio no usa cookies propias, formularios ni herramientas de rastreo. Si me escribes por correo, uso tu dirección solo para responderte. Los pagos los procesa Polar en una ventana segura que se abre sobre esta página; Polar recibe los datos necesarios para cobrar y enviarte tu licencia, y puede usar cookies propias durante el pago. La app Domingo no envía tus textos a ningún servidor.</p>
-    </details>
-  </div>
-</footer>
-<div class="aviso" id="aviso" role="status"></div>
-<dialog class="pop-nov" id="pop-nov" aria-labelledby="pop-nov-t">
-  <div class="pop-img"><img src="../img/novedades/taller-leccion.webp" width="760" height="639" alt="Lección del Taller de poema en Domingo 3.0." loading="lazy"></div>
-  <div class="pop-txt">
-    <span class="versal">Ya disponible</span>
-    <h2 id="pop-nov-t">Llega Domingo <span class="sin-31">3.0</span><span class="solo-31">3.1</span></h2>
-    <p>Talleres de escritura con su propio botón, un Cuaderno al estilo bullet journal, dieciséis páginas para el diario, convertir de Word, PDF o Scrivener, publicar en tu blog y un Estudio más completo.</p>
-    <p class="solo-31" style="color:var(--terra)">Y en la 3.1: exporta tu diario a un PDF con diseño, escucha música mientras escribes y corrige con marcas de color.</p>
-    <p class="chico">Si ya tienes Domingo, la actualización es gratis. La app te avisa.</p>
-    <div class="acciones"><a class="boton primario" href="../novedades/">Ver lo nuevo</a><button class="boton secundario" type="button" data-cerrar>Ahora no</button></div>
-  </div>
-  <button class="pop-x" type="button" data-cerrar aria-label="Cerrar">×</button>
-</dialog>
-<script src="../js/sitio.js"></script>
-<script src="../js/movimiento.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/@polar-sh/checkout@0.1/dist/embed.global.js" defer data-auto-init></script>
+<footer class="pie"><div class="w"><div><a class="marca" href="../"><img src="../img/d4/logo-pelaje.png" alt="" width="42" height="26">Domingo</a><p class="lema">Escribe como si fuera domingo</p><p>Un estudio de escritura en español para Mac y Windows, hecho en Monterrey por Emilio Saldaña.</p></div><div><h4>La app</h4><ul><li><a href="../funciones/">Funciones</a></li><li><a href="../estudios/">Estudios</a></li><li><a href="../companeros/">Compañeros</a></li><li><a href="../novedades/">Lo nuevo en 4.0</a></li><li><a href="../guia/">Instructivo</a></li></ul></div><div><h4>Empezar</h4><ul><li><a href="../precio/#descargas">Descargar</a></li><li><a href="../lite/">Domingo Lite</a></li><li><a href="../instalar/">Cómo instalar</a></li><li><a href="../precio/">Precio</a></li></ul></div><div><h4>Domingo</h4><ul><li><a href="../historia/">Historia</a></li><li><a href="../historia/#convocatoria">Convocatoria</a></li><li><a href="../preguntas/">Preguntas</a></li><li><a href="../preguntas/#contacto">Contacto</a></li><li><a href="https://www.instagram.com/domingo.app/" rel="noopener">Instagram</a></li></ul></div><div class="final"><span>© <span id="anio">2026</span> Domingo · domingo-app.com.mx</span><span>contacto@domingo-app.com.mx</span></div></div></footer>
+<script src="../js/d4.js"></script>
 </body>
 </html>
