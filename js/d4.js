@@ -7,6 +7,7 @@ const CONFIG = {
   // Instaladores (último release publicado en domingo-descargas)
   descargaMac: "https://github.com/emiliosalmen/domingo-descargas/releases/latest/download/Domingo-mac.dmg",
   descargaWin: "https://github.com/emiliosalmen/domingo-descargas/releases/latest/download/Domingo-windows.exe",
+  descargaClassic: "https://github.com/emiliosalmen/domingo-descargas/releases/download/v3.1.2/Domingo-mac.dmg",
   precio: 499
 };
 
@@ -43,7 +44,7 @@ const RETOS = {
   /* Compra, Lite y descargas */
   $$("[data-cta]").forEach(a => { a.href = CONFIG.checkout; a.setAttribute("data-polar-checkout", ""); a.setAttribute("data-polar-checkout-theme", "light"); });
   $$("[data-lite]").forEach(a => { a.href = R + "probar/"; });
-  [["#descarga-mac", CONFIG.descargaMac], ["#descarga-win", CONFIG.descargaWin]].forEach(([s, u]) => pon(s, a => { a.href = u; }));
+  [["#descarga-mac", CONFIG.descargaMac], ["#descarga-win", CONFIG.descargaWin], ["#descarga-classic", CONFIG.descargaClassic]].forEach(([s, u]) => pon(s, a => { a.href = u; }));
   $$("[data-precio]").forEach(e => { e.textContent = CONFIG.precio; });
   pon("#anio", e => { e.textContent = new Date().getFullYear(); });
 

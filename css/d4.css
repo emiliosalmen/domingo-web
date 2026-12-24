@@ -286,9 +286,14 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
 .descarga:hover{box-shadow:var(--e3),var(--hl)}
 .descarga svg{width:40px;height:40px;flex:none}
 .descarga b{display:block;font:600 20px/1.2 var(--fs)}
-.descarga span{font-size:14.5px;color:var(--mu)}
+.descarga span{display:block;margin-top:4px;font-size:14.5px;line-height:1.45;color:var(--mu)}
+.descarga em{display:inline-block;vertical-align:3px;margin-left:6px;font:500 12px/1 var(--fu);font-style:normal;color:var(--ac);background:var(--acs);border-radius:var(--r);padding:4px 7px;white-space:nowrap}
+.descarga.classic{grid-column:1/-1;background:transparent;box-shadow:inset 0 0 0 .5px var(--hair);padding:16px 24px}
+.descarga.classic:hover{box-shadow:inset 0 0 0 .5px var(--hair),var(--e1)}
+.descarga.classic svg{width:28px;height:28px;opacity:.7}
+.descarga.classic b{font-size:16px}.descarga.classic em{color:var(--mu);background:var(--pozo)}
 .descarga[aria-disabled=true]{opacity:.5;pointer-events:none}
-@media (max-width:700px){.descargas{grid-template-columns:1fr}}
+@media (max-width:700px){.descargas{grid-template-columns:1fr}.descarga{padding:20px;gap:14px}.descarga b{font-size:18px}.descarga.classic b{font-size:15.5px}}
 
 /* Preguntas */
 .faq{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;padding:36px 0;border-top:.5px solid var(--hair)}
