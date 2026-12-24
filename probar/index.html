@@ -8283,6 +8283,7 @@ html[data-theme='dark'] .hab4 .cal > div[style*='--pd'] { --pk: var(--pd); color
 html[data-estilo='boceto'][data-theme='dark'] .bo8ev em { color: var(--d4-ink); }
 html[data-theme='dark'] .lx4-so span.v { color: var(--d4-ink); }
 html[data-theme] #repisa5 button.em > span, html[data-theme] .mesa-ed.sin { color: var(--d4-mu); }
+#mapS, #mapS text { user-select: none; -webkit-user-select: none; }
 html[data-estilo='wabi']{--f-ui:'WorkSans',sans-serif;--f-tx:'Lora',Georgia,serif;--f-ti:'Lora',Georgia,serif;
 --w5-fibra:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .32 0 0 0 0 .27 0 0 0 0 .2 0 0 0 .55 0'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='.5'/></svg>")}
 html[data-estilo='wabi'] body{font-family:var(--d4-fu)}
@@ -11857,7 +11858,7 @@ function diferido(nombre, id) {
     }
   });
 }
-const APP_VERSION = '4.0.0',
+const APP_VERSION = '4.0.2',
   $ = s => document.querySelector(s),
   KEY = 'binder-v1',
   UIK = 'domingo-ui',
@@ -33440,7 +33441,7 @@ function timeSvg(m, pal, bg, zm) {
       MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
       tk = (v, t, big) => {
         const x = X(v),
-          tapa = up.some(u => (u.lane === 0 ? x > u.x - 16 - String(t).length * 3 && x < u.x + Math.max(tw(u.t), tw(u.d)) + 6 && false : 0) || Math.abs(u.x - x) < 16 + String(t).length * 3);
+          tapa = up.some(u => (SD < 52 && u.lane === 0 && x > u.x - String(t).length * 4 && x < u.x + Math.max(tw(u.t), tw(u.d)) + 7 + String(t).length * 4) || Math.abs(u.x - x) < 16 + String(t).length * 3);
         h += `<path d="M${x} ${ay - (big ? 6 : 4)}V${ay + (big ? 6 : 4)}" style="stroke:${pal.ln};stroke-width:${big ? 2 : 1.2}px"/>${tapa ? '' : `<text x="${x}" y="${ay - 11}" text-anchor="middle" font-size="${big ? 11 : 10}" ${big ? 'font-weight="600"' : ''} style="fill:${pal.ln}">${t}</text>`}`;
       };
     let niv = 'años';
@@ -38542,9 +38543,28 @@ function anaFam(b) {
   }
   if (q('#famA')) {
     let tm = 0;
+    q('#famA').onmousedown = e => {
+      if (e.button) return;
+      e.preventDefault();
+      const pon = x => {
+        const n = $('#famA');
+        if (!n) return;
+        const c = n.getBoundingClientRect(),
+          v = Math.round(+n.min + Math.max(0, Math.min(1, (x - c.left - 8) / Math.max(1, c.width - 16))) * (n.max - n.min));
+        if (v === +n.value) return;
+        n.value = v;
+        n.dispatchEvent(new Event('input'));
+      };
+      const mueve = ev => (ev.buttons & 1 ? pon(ev.clientX) : fin()),
+        fin = () => (removeEventListener('mousemove', mueve), removeEventListener('mouseup', fin));
+      addEventListener('mousemove', mueve);
+      addEventListener('mouseup', fin);
+      e.target.focus({ preventScroll: true });
+      pon(e.clientX);
+    };
     q('#famA').oninput = e => {
       S.famA = +e.target.value;
-      q('#famAv').textContent = S.famA;
+      if ($('#famAv')) $('#famAv').textContent = S.famA; // Imprenta guarda el número en otro lugar
       clearTimeout(tm);
       cancelAnimationFrame(famA_raf);
       famA_raf = requestAnimationFrame(() => {
@@ -52023,7 +52043,31 @@ async function openInTab(text, info) {
   if (esNuevo(d) && !(await avisoNuevo(d, info.name))) return;
   const ex = info.path ? TABS.findIndex(t => t.FILE.path === info.path) : -1;
   if (ex >= 0) {
+    syncCur();
+    const t = TABS[ex],
+      suc = tDirty(t);
+    if (window.domingoFS && (d.ts || 0) > (t.FILE.ts || 0) && (d.ts || 0) !== (t.S.ts || 0) && t.FILE.ts) {
+      if (!suc) {
+        await copiaHacer(t, true);
+        if (d._pdfs) {
+          for (const id of Object.keys(d._pdfs)) await pdfPut(id, b64ToBuf(d._pdfs[id]));
+          delete d._pdfs;
+        }
+        TABS[ex] = Object.assign(newTabObj(d, { path: info.path, name: info.name, ts: d.ts || 0 }, t.key), { id: t.id });
+        loadTab(ex);
+        persistS();
+        persistFile();
+        if (domingoFS.visto) domingoFS.visto(info.path);
+        toast('Se cargó la versión más reciente del archivo.');
+        return;
+      }
+      switchTab(ex);
+      avisoCambio4(t);
+      return;
+    }
+    if (window.domingoFS && !suc && (d.ts || 0) < (t.FILE.ts || 0)) t.FILE.ts = d.ts || 0;
     switchTab(ex);
+    fileUI();
     return;
   }
   if (TABS.length >= MAXT) return limitMsg();
@@ -52041,6 +52085,7 @@ async function openInTab(text, info) {
   TABS.push(t);
   loadTab(TABS.length - 1);
   persistS();
+  if (info.path && window.domingoFS && domingoFS.visto) domingoFS.visto(info.path);
   setSync('Abierto ' + t.FILE.name);
 }
 async function closeTab(i) {
@@ -52210,7 +52255,7 @@ function fileUI() {
     domingoFS.setDirty(ds.length > 0, ds.length > 1 ? ds.length + ' manuscritos' : (ds[0] || t).FILE.name);
   }
 }
-async function saveTab(t, as, auto) {
+async function saveTab(t, as, auto, encima) {
   if (esNuevo(t.S) && !as) {
     toast('Este archivo es de una versión más nueva. Está en solo lectura; usa Guardar como para hacer una copia.');
     return false;
@@ -52230,7 +52275,21 @@ async function saveTab(t, as, auto) {
       if (!p || as) {
         p = await domingoFS.saveAs(nm, data);
         if (!p) return false;
-      } else await domingoFS.save(p, data);
+      } else {
+        const r = await domingoFS.save(p, data, encima);
+        if (r !== true) {
+          if (r === 'cambio' || r === 'falta' || auto) {
+            t.lastAuto = Date.now(); // el autoguardado vuelve a avisar en su siguiente turno, no cada quince segundos
+            setSync('Sin guardar en el archivo');
+            if (r === 'cambio') avisoCambio4(t);
+            else if (r === 'falta') avisoFalta4(t);
+            else avisoGuardar4(t);
+            return false;
+          }
+          p = await domingoFS.saveAs(nm, data, p);
+          if (!p) return false;
+        }
+      }
       t.FILE.path = p;
       t.FILE.name = baseName(p);
     } else if (window.showSaveFilePicker && LOCAL) {
@@ -53979,6 +54038,37 @@ function avisoGuardar4(t) {
     ]
   });
 }
+const avisoVe4 = t => {
+  const i = TABS.indexOf(t);
+  if (i >= 0 && i !== CUR) switchTab(i);
+  return i >= 0;
+};
+function avisoCambio4(t) {
+  const n = t.FILE.name;
+  aviso4({
+    t: 'El archivo cambió fuera de Domingo.',
+    d: '«' + n + '» tiene cambios hechos en otra computadora o por un servicio como iCloud. No se reemplazó nada y tu trabajo sigue aquí.',
+    acc: [
+      ['Abrir la otra versión', async () => {
+        const d = await domingoFS.relee(t.FILE.path);
+        if (!d) return avisoFalta4(t);
+        openInTab(d, { path: null, name: n + ' (otra versión)' }).catch(() => toast('No se pudo leer la otra versión.'));
+      }],
+      ['Guardar la mía aparte', () => avisoVe4(t) && saveFile(true)],
+      ['Reemplazar con la mía', () => avisoVe4(t) && saveTab(t, false, false, true)]
+    ]
+  });
+}
+function avisoFalta4(t) {
+  aviso4({
+    t: 'El archivo ya no está en su lugar.',
+    d: '«' + t.FILE.name + '» se movió, se borró o su disco no está conectado. Tu trabajo sigue aquí. Elige dónde guardarlo.',
+    acc: [
+      ['Guardar como…', () => avisoVe4(t) && saveFile(true)],
+      ['Reintentar', () => avisoVe4(t) && saveFile(false)]
+    ]
+  });
+}
 let avCopia4 = 0;
 function avisoCopia4(t) {
   if (!window.domingoFS || Date.now() - avCopia4 < 10 * 60000) return;
@@ -55007,7 +55097,11 @@ async function renderPage(pdf, w, sc, item) {
   if (oc) {
     capaOcr(tl, oc, vp);
   } else if (lib.TextLayer) {
-    await new lib.TextLayer({ textContentSource: page.streamTextContent(), container: tl, viewport: vp }).render();
+    const fuera = tl.cloneNode(false);
+    await new lib.TextLayer({ textContentSource: page.streamTextContent(), container: fuera, viewport: vp }).render();
+    if (w._sc !== sc) return;
+    for (const x of fuera.attributes) tl.setAttribute(x.name, x.value);
+    tl.replaceChildren(...fuera.childNodes);
   } else if (lib.renderTextLayer) {
     await lib.renderTextLayer({ textContentSource: page.streamTextContent(), container: tl, viewport: vp }).promise;
   }
@@ -69442,6 +69536,20 @@ try {
   navigator.storage && navigator.storage.persist && navigator.storage.persist();
 } catch (e) {}
 if (typeof nota40 === 'function') nota40();
+if (window.domingoFS && domingoFS.conoce)
+  (async () => {
+    let n = 0;
+    for (const t of TABS)
+      if (t.FILE.path && !esNuevo(t.S) && !(await domingoFS.conoce(t.FILE.path))) {
+        t.FILE.ts = 0;
+        n++;
+      }
+    if (!n) return;
+    FILE = TABS[CUR].FILE;
+    persistFile();
+    fileUI();
+    setSync('Cambios sin guardar');
+  })();
 document.documentElement.classList.remove('arr');
 </script>
 <script>requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(function(){var s=document.createElement('script');s.textContent=document.getElementById('app-js').textContent;document.body.appendChild(s)},0)})})</script><div id="aviso-movil" hidden style="position:fixed;inset:0;z-index:2147483000;background:rgba(23,22,19,.55);display:flex;align-items:center;justify-content:center;padding:20px">
