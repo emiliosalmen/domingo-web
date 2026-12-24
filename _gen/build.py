@@ -192,8 +192,7 @@ inicio = f'''<div class="noche">@BARRA@
  <div class="luz"><div class="detras"></div>{win('e-clasico-sepia', 'La app de Domingo con una escena abierta', lazy=False)}</div>
 </section>
 <div class="piso"></div>
-<div class="caminan" aria-hidden="true"><div class="cam d"></div><div class="cam m"></div>
- <img class="px carro" src="@R@img/d4/sp/objetos-lugares-carro.png" alt=""><img class="px yoshi-c" src="@R@img/d4/sp/yoshi-poses-escondido-lado.png" alt=""><span class="globo">Yoshi sale cuando te detienes</span></div>
+<div class="caminan" aria-hidden="true"><div class="cam" data-c="misi"></div><div class="cam" data-c="domingo"></div><div class="cam" data-c="yoshi"></div></div>
 </div>
 
 <section class="banda hoja"><div class="w" id="recorrido" data-s='{esc(REC)}'>

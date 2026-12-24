@@ -113,17 +113,8 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
 .piso{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(var(--mad),#4A321F);border-top:2px solid #6E4D31}
 .piso::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 210px,rgba(0,0,0,.25) 210px 212px),linear-gradient(rgba(255,190,110,.12),transparent 60%)}
 .caminan{position:absolute;bottom:72px;left:0;right:0;height:90px;z-index:2;pointer-events:none}
-.cam{position:absolute;bottom:0;background-repeat:no-repeat;image-rendering:pixelated;animation:paso .9s steps(8) infinite,cruza linear infinite}
-.cam.d{width:104px;height:116px;background-image:url(../img/d4/sp/domingo-animaciones-caminando.png);background-size:832px 116px;--w:-832px;animation-duration:.9s,48s;bottom:-8px}
-.cam.m{width:158px;height:176px;background-image:url(../img/d4/sp/misi-animaciones-caminando.png);background-size:1264px 176px;--w:-1264px;animation-duration:.9s,60s;animation-delay:0s,-22s;bottom:-22px}
-@keyframes paso{to{background-position-x:var(--w)}}
-@keyframes cruza{from{left:-200px}to{left:calc(100% + 40px)}}
-@media (prefers-reduced-motion:reduce){.cam.d{left:12%}.cam.m{left:26%}}
-.carro{position:absolute;right:7%;bottom:-4px;width:260px}
-.yoshi-c{position:absolute;right:calc(7% + 206px);bottom:6px;width:62px}
-.globo{position:absolute;right:calc(7% + 118px);bottom:96px;background:#F3EDE1;color:var(--tinta);font:italic 400 15px/1.3 var(--fs);padding:8px 12px;border-radius:8px;white-space:nowrap}
-.globo::after{content:"";position:absolute;left:28px;bottom:-6px;border:6px solid transparent;border-top-color:#F3EDE1;border-bottom:0}
-@media (max-width:900px){.portada{grid-template-columns:1fr;padding-bottom:250px}.carro{width:180px;right:4%}.yoshi-c{right:calc(4% + 140px);width:46px}.globo{display:none}}
+.cam{position:absolute;left:0;bottom:0;background-repeat:no-repeat;image-rendering:pixelated;will-change:transform}
+@media (max-width:900px){.portada{grid-template-columns:1fr;padding-bottom:250px}}
 
 /* Recorrido por secciones (selector como el de la app) */
 .seg{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;background:var(--pozo);border-radius:var(--r3);box-shadow:inset 0 0 0 .5px var(--hair)}

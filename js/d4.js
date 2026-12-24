@@ -12,7 +12,7 @@ const CONFIG = {
 
 /* Domingo de escritura: una consigna por semana, cambia cada domingo a las 00:00 de Monterrey. Al terminar la lista vuelve a empezar. */
 const RETOS = {
-  inicio: "2026-11-29",
+  inicio: "2026-12-27",
   lista: [
     "Escribe la primera línea de la historia que nunca terminaste.",
     "Describe tu lugar para escribir en una sola frase.",
@@ -104,7 +104,7 @@ const RETOS = {
     const m = location.hash.match(/prueba-reto-(\d{4}-\d{2}-\d{2})/); if (m) hoy = Date.parse(m[1] + "T00:00:00Z");
     const sem = Math.floor((hoy - base) / (7 * DIA)), i = Math.max(0, sem) % RETOS.lista.length;
     c.textContent = RETOS.lista[i];
-    pon("#reto-semana", e => { e.textContent = sem < 0 ? "Empieza este domingo" : "Reto " + (sem + 1); });
+    pon("#reto-semana", e => { e.textContent = sem < 0 ? "Primer reto" : "Reto " + (sem + 1); });
     pon("#reto-fecha", e => { e.textContent = new Date(base + Math.max(0, sem) * 7 * DIA).toLocaleDateString("es-MX", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }); });
   });
 
@@ -161,4 +161,49 @@ const RETOS = {
   ["scroll", "pointermove", "pointerdown", "keydown", "touchstart", "wheel"].forEach(ev => addEventListener(ev, () => { esconder(); programar(); }, { passive: true }));
   programar();
   window.__yoshi = { salir, esconder };
+})();
+
+/* Domingo, Misi y Yoshi caminan en fila por el piso de la portada.
+   Como en la app, los cuadros avanzan con la distancia: un ciclo de pasos cada 25 píxeles de arte.
+   Escala de cada uno = zoom × escala de su animación (Misi 1.3, Domingo 0.9, Yoshi 0.7). */
+(function () {
+  const caja = document.querySelector(".caminan"); if (!caja) return;
+  const R = document.documentElement.dataset.raiz || "";
+  const A = { misi: { fw: 45, fh: 50, e: 1.3 }, domingo: { fw: 43, fh: 48, e: .9 }, yoshi: { fw: 44, fh: 51, e: .7 } };
+  const cams = [...caja.querySelectorAll(".cam")];
+  const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let Z = 2, filas = [], largo = 0, x = 0, t0 = 0;
+  function mide() {
+    Z = innerWidth < 600 ? 1.4 : innerWidth < 1000 ? 1.8 : 2.2;
+    let off = 0; filas = [];
+    cams.forEach(c => {
+      const a = A[c.dataset.c], w = a.fw * a.e * Z, h = a.fh * a.e * Z;
+      c.style.width = w + "px"; c.style.height = h + "px";
+      c.style.backgroundImage = `url(${R}img/d4/sp/${c.dataset.c}-animaciones-caminando.png)`;
+      c.style.backgroundSize = `${w * 8}px ${h}px`;
+      filas.push({ c, w, off, ciclo: 25 * Z * a.e });
+      off += w + 22 * Z;          // separación entre ellos, como en la salita
+    });
+    largo = off;
+  }
+  function pinta(xx) {
+    filas.forEach(f => {
+      const pos = xx - f.off;                       // el primero va adelante
+      const k = Math.floor((((pos / f.ciclo) % 1) + 1) % 1 * 8);
+      f.c.style.transform = `translateX(${pos}px)`;
+      f.c.style.backgroundPositionX = `${-k * f.w}px`;
+    });
+  }
+  mide(); addEventListener("resize", mide);
+  if (quieto) { pinta(innerWidth * .55); return; }
+  x = -40;
+  function paso(t) {
+    if (!t0) t0 = t;
+    const dt = Math.min(.05, (t - t0) / 1000); t0 = t;
+    x += 39 * Z * dt;                                // 78 px/s a zoom 2, la velocidad de la app
+    if (x - largo > innerWidth + 40) x = -40;        // al salir, la fila vuelve a entrar por la izquierda
+    pinta(x);
+    requestAnimationFrame(paso);
+  }
+  requestAnimationFrame(paso);
 })();
