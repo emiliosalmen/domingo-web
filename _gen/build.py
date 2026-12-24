@@ -104,7 +104,7 @@ AREAS = [
             ('Relaciones', 'Lazos con tipo, fuerza, dirección y capítulo.', 'relaciones'),
             ('Familia', 'El árbol en el año de la historia, con edades al día.', 'familia'),
             ('Línea de tiempo', 'Un carril por personaje y el orden de lectura abajo.', 'tiempo'),
-            ('Etiquetas', 'Los nombres de tu texto se vuelven personajes, lugares y objetos.', 'etiquetas'),
+            ('Etiquetas', 'Domingo lee tu texto y te ofrece sus personajes y lugares para hacer sus fichas de una vez.', 'etiquetas'),
             ('Lenguas inventadas', 'Sonidos, diccionario, gramática y traductor.', 'lenguas')]),
     dict(id='relato', n='Relato', img='w-tramas', img2='w-guion', alt='Tramas y tensión de La casa del faro',
          t='La forma de tu historia, a la vista', s='La curva de tensión arriba y los hilos de cada trama abajo, sobre las mismas escenas. Lo que abres y no cierras te lo dice antes de que lo diga un lector.',
@@ -121,7 +121,7 @@ AREAS = [
             ('Poesía', 'Sílabas, medida de cada verso, estrofas y rima.', 'poesia'),
             ('Versiones', 'Reescribe sabiendo que puedes volver.', 'versiones'),
             ('Colaborar', 'Manda tu texto a quien no usa Domingo y recibe sus notas.', 'revision-externa')]),
-    dict(id='estudio', n='Estudio', img='w-academico', img2='w-editorial', alt='Modo académico con la tesis y las fichas',
+    dict(id='estudio', n='Académico', img='w-academico', img2='w-editorial', alt='Modo académico con la tesis y las fichas',
          t='Para tu tesis, tu ensayo o tu investigación', s='Lee tus fuentes dentro de la app, subraya y la ficha se crea sola. Arrastra la cita al texto y Domingo arma la bibliografía.',
          h=[('Modo estudio', 'Domingo para ensayos, tesis y trabajos académicos.', 'modoestudio'),
             ('PDF al lado', 'Subrayar crea ficha; arrastrar inserta la cita.', 'investigacion'),
@@ -528,7 +528,7 @@ pagina('historia/', 'Historia · Domingo', 'Domingo se llama como el chihuahua d
 
 # ---------------------------------------------------------------- NOVEDADES 4.0
 NOV = [('Diez estudios que cambian la forma', 'e-imprenta-escaleta', 'Escaleta de Imprenta', ['Cada estudio es una persona que escribe de cierta manera, con su color, su letra y sus materiales.', 'Las herramientas cambian de forma: el corcho es un estante en Acanthus, un río en Aurora y una matriz en Bauhaus.', 'Tu manuscrito es el mismo en los diez.']),
-       ('Un test para encontrar el tuyo', 'w-estudio-test', 'El resultado del test de estudios', ['Siete preguntas sobre cómo escribes, y el estudio que te sale queda abierto.', 'Una tabla para comparar los diez.', 'Un taller de tres minutos por estudio, sobre una obra de muestra.']),
+       ('Un test para encontrar el tuyo', 'w-estudio-test', 'El resultado del test de estudios', ['Siete preguntas sobre cómo escribes, y el estudio que va contigo, con sus razones.', 'Una tabla para comparar los diez.', 'Un taller de tres minutos por estudio, sobre una obra de muestra.']),
        ('Un mapa del lugar que se dibuja solo', 'w-geografico', 'Mapa del lugar', ['Pintas tierra, agua, bosque y montaña, y el mapa se traza con la cartografía de tu estudio.', 'Treinta sellos ilustrados: naturaleza, lugares y momentos del relato.', 'Las rutas salen de tus escenas, y se exporta como lámina.']),
        ('Tus personajes en el tiempo de la historia', 'w-relaciones', 'Mapa de relaciones', ['Relaciones con tipo, fuerza, dirección y el capítulo en que cambian.', 'Familia con el año de la historia: edades al día y quien ya murió se atenúa.', 'Línea de tiempo con un carril por personaje y el orden de lectura.']),
        ('Una sola mesa para tu libro', 'w-carriles', 'Carriles', ['Corcho, Esquema y Carriles comparten lo que eliges.', 'Tramas y tensión en una sola vista, con los hilos que abres y cierras.', 'Fichas con punto de vista, lugar y color.']),
@@ -540,7 +540,7 @@ novedades = f'''<main id="contenido"><section class="w cab"><h1>Domingo 4.0</h1>
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div>
 <div class="gratis-4"><div><b>Gratis si ya tienes Domingo</b><span>La 4.0 no se vuelve a pagar. Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</span></div>
 <ol><li>La app te avisa que hay una versión nueva, o búscala en Configuración, Licencia.</li><li>Descarga la 4.0 e instálala encima de la anterior.</li><li>Abre tus archivos. Abren igual, ya con la casa nueva.</li></ol></div></section>
-<div class="w">{nov}</div></main>
+<div class="w"><section class="nov" id="v402"><div class="tx"><h2>Domingo 4.0.2</h2><ul><li>Guardar escribe siempre en tu archivo .mingo, y te avisa si el archivo cambió en otra computadora o se movió de lugar.</li><li>Mundo te ofrece los nombres que ya están en tu texto y hace sus fichas de una vez.</li><li>Un personaje que se menciona ya cuenta en Presencia, Mesa, Historia y Arcos.</li><li>Los lazos se escriben como una frase, y Familia distingue abuelas y nietas.</li><li>Los diez estudios están abiertos desde el primer día.</li><li>Ir a te dice qué puedes hacer antes de que escribas nada.</li><li>Un libro nuevo sale en 15 × 23 cm.</li></ul></div>{win('w-relaciones', 'Mapa de relaciones')}</section>{nov}</div></main>
 <section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Escribe como si fuera domingo</h2><p>Gratis para quien ya tiene licencia. Tus archivos de antes abren igual.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar</a></div></div></section>'''
 pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, mapa del lugar, relaciones y familia en el tiempo de la historia, una sola mesa, corrección en el texto y compañeros nuevos.', novedades)
 
@@ -548,7 +548,7 @@ pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, map
 exec(open(os.path.join(os.path.dirname(__file__), 'guia.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- sitemap
-hoy = '2026-12-23'
+hoy = '2026-12-24'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in PAGS + ['lite/', 'instalar/'] if p != 'lite/' or True) + '</urlset>\n'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in dict.fromkeys(PAGS + ['instalar/'])) + '</urlset>\n'
 open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(sm)

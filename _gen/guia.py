@@ -5,6 +5,7 @@ GI = json.load(open(f'{APP}/src/guia/index.json', encoding='utf8'))
 
 def guia_html(t):
     t = re.sub(r'<!--dom-->[\s\S]*?<!--/dom-->', '', t)
+    t = re.sub(r'\s*<!--app-->[\s\S]*?<!--/app-->', '', t)
     t = re.sub(r'<!--vp:[^>]*-->', '', t)
     t = re.sub(r'@@IMG:([\w-]+)@@', lambda m: '@R@img/guia/' + m.group(1) + '.webp', t)
     t = re.sub(r'<button[^>]*data-g="([^"]+)"[^>]*>(.*?)</button>', lambda m: '<a class="gref" href="@R@guia/' + m.group(1) + '/">' + m.group(2) + '</a>', t, flags=re.S)
