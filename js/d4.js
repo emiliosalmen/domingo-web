@@ -7,8 +7,8 @@ const CONFIG = {
   // Instaladores (último release publicado en domingo-descargas)
   descargaMac: "https://github.com/emiliosalmen/domingo-descargas/releases/latest/download/Domingo-mac.dmg",
   descargaWin: "https://github.com/emiliosalmen/domingo-descargas/releases/latest/download/Domingo-windows.exe",
-  descargaClassic: "https://github.com/emiliosalmen/domingo-descargas/releases/download/v3.1.2/Domingo-mac.dmg",
-  descargaClassicWin: "https://github.com/emiliosalmen/domingo-descargas/releases/download/v3.1.2/Domingo-windows.exe",
+  descargaClassic: "https://github.com/emiliosalmen/domingo-descargas/releases/download/v3.1.3/Domingo-mac.dmg",
+  descargaClassicWin: "https://github.com/emiliosalmen/domingo-descargas/releases/download/v3.1.3/Domingo-windows.exe",
   precio: 499
 };
 
