@@ -435,3 +435,9 @@ details.extra summary{cursor:pointer;font:500 15.5px var(--fu)}
 .licencia label{display:block;font-size:13px;color:var(--mu);margin-bottom:6px}
 .licencia .campo{background:var(--pozo);border-radius:var(--r);box-shadow:inset 0 0 0 .5px var(--hair);padding:11px 12px;font:400 14px ui-monospace,Menlo,monospace;color:var(--tin2);margin-bottom:14px}
 @media (max-width:900px){.camino,.fichas{grid-template-columns:1fr}.paso .w{grid-template-columns:1fr;gap:20px}}
+.v402{margin-top:56px;padding-top:34px;border-top:.5px solid var(--hair)}
+.v402 h2{font:500 30px/1.2 var(--fs)}.v402 .fecha{color:var(--mu);font-size:15px;margin:6px 0 18px}
+.v402 ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;max-width:980px}
+.v402 li{color:var(--tin2);font-size:15.5px;line-height:1.55;padding-left:16px;border-left:2px solid var(--sen)}
+.v402 li b{display:block;color:var(--tinta);font:600 17px/1.3 var(--fs);margin-bottom:2px}
+@media (max-width:760px){.v402 ul{grid-template-columns:1fr}}

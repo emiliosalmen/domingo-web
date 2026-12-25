@@ -297,7 +297,7 @@ for i, e in enumerate(ESTUDIOS):
 estudios = f'''<main id="contenido">
 {vestir('Diez estudios. Una sola casa.', ver_mas=False)}
 <section class="w cab" style="padding-bottom:40px"><h2>Escribe en el estudio que se parece a ti</h2><p class="sub">Cada estudio es una persona que escribe de cierta manera. El mismo dato se ve en otra mesa: un mapa de relaciones es un reparto en Imprenta, una constelación en Aurora y fotos en el corcho en Bohemio. Cambias de estudio en Configuración y tus archivos no cambian.</p></section>
-<section class="banda hoja"><div class="w"><div class="dos"><h2>¿Cuál va contigo?</h2><p class="sub">En Talleres hay un test de siete preguntas sobre cómo escribes: qué quieres tener enfrente, cómo te empieza una historia, qué te pasa al ver cuántas palabras llevas. El estudio que te sale queda abierto en ese momento.</p></div>
+<section class="banda hoja"><div class="w"><div class="dos"><h2>¿Cuál va contigo?</h2><p class="sub">En Talleres hay un test de siete preguntas sobre cómo escribes: qué quieres tener enfrente, cómo te empieza una historia, qué te pasa al ver cuántas palabras llevas. Desde la 4.0.2 los diez estudios están abiertos desde el primer día; el test te dice cuál va contigo.</p></div>
 {win('w-estudio-test', 'El resultado del test de estudios')}
 <ol class="pasos" style="margin-top:34px"><li><b>Haz el test</b><span>Te dice cuál, por qué y el que le sigue.</span></li><li><b>Compáralos</b><span>Los diez en una tabla: qué ves al escribir, dónde están las herramientas y para qué va bien cada uno.</span></li><li><b>Prueba uno en tres minutos</b><span>Cada estudio tiene su taller corto sobre una obra de muestra. Tu manuscrito no se toca.</span></li></ol></div></section>
 {filas}
@@ -388,7 +388,7 @@ precio = f'''<main id="contenido">
 </section>
 <section class="banda hoja" id="descargas"><div class="w">
  <div class="dos"><h2>Descargar Domingo</h2><p class="sub">Descárgala gratis y úsala catorce días. Al terminar, tus manuscritos siguen ahí para leer y exportar; para seguir escribiendo, compra tu licencia.</p></div>
- <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.0</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.0</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.2</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.2</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
+ <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.2</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.2</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.2</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.2</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
  <p style="margin-top:20px" class="chica">¿Primera vez? La <a class="enl" href="@R@instalar/">guía de instalación</a> explica el aviso de Mac y el de Windows. Sin instalar nada, prueba <a class="enl" data-lite href="@R@lite/">Domingo Lite</a>.</p>
 </div></section>
 <section class="banda"><div class="w"><h2 style="margin-bottom:10px">Antes de comprar</h2>
@@ -408,7 +408,7 @@ instalar = f"""<main id="contenido">
 
 <section class="paso banda hoja" id="descarga"><div class="w">
  <div><p class="num">Paso 1</p><h2>Descarga</h2><p class="sub" style="margin-top:14px">No necesitas clave para empezar. Si ya compraste, ten a la mano la clave de tu correo de compra.</p></div>
- <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.0</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.0</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.2</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.2</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
+ <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.2</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.2</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.2</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.2</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
  <p class="chica" style="margin-top:16px">Descarga Domingo solo desde domingo-app.com.mx o desde los enlaces de tu correo de compra.</p></div>
 </div></section>
 
@@ -528,7 +528,7 @@ pagina('historia/', 'Historia · Domingo', 'Domingo se llama como el chihuahua d
 
 # ---------------------------------------------------------------- NOVEDADES 4.0
 NOV = [('Diez estudios que cambian la forma', 'e-imprenta-escaleta', 'Escaleta de Imprenta', ['Cada estudio es una persona que escribe de cierta manera, con su color, su letra y sus materiales.', 'Las herramientas cambian de forma: el corcho es un estante en Acanthus, un río en Aurora y una matriz en Bauhaus.', 'Tu manuscrito es el mismo en los diez.']),
-       ('Un test para encontrar el tuyo', 'w-estudio-test', 'El resultado del test de estudios', ['Siete preguntas sobre cómo escribes, y el estudio que te sale queda abierto.', 'Una tabla para comparar los diez.', 'Un taller de tres minutos por estudio, sobre una obra de muestra.']),
+       ('Un test para encontrar el tuyo', 'w-estudio-test', 'El resultado del test de estudios', ['Siete preguntas sobre cómo escribes y el estudio que va contigo.', 'Una tabla para comparar los diez.', 'Un taller de tres minutos por estudio, sobre una obra de muestra.']),
        ('Un mapa del lugar que se dibuja solo', 'w-geografico', 'Mapa del lugar', ['Pintas tierra, agua, bosque y montaña, y el mapa se traza con la cartografía de tu estudio.', 'Treinta sellos ilustrados: naturaleza, lugares y momentos del relato.', 'Las rutas salen de tus escenas, y se exporta como lámina.']),
        ('Tus personajes en el tiempo de la historia', 'w-relaciones', 'Mapa de relaciones', ['Relaciones con tipo, fuerza, dirección y el capítulo en que cambian.', 'Familia con el año de la historia: edades al día y quien ya murió se atenúa.', 'Línea de tiempo con un carril por personaje y el orden de lectura.']),
        ('Una sola mesa para tu libro', 'w-carriles', 'Carriles', ['Corcho, Esquema y Carriles comparten lo que eliges.', 'Tramas y tensión en una sola vista, con los hilos que abres y cierras.', 'Fichas con punto de vista, lugar y color.']),
@@ -540,6 +540,12 @@ novedades = f'''<main id="contenido"><section class="w cab"><h1>Domingo 4.0</h1>
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div>
 <div class="gratis-4"><div><b>Gratis si ya tienes Domingo</b><span>La 4.0 no se vuelve a pagar. Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</span></div>
 <ol><li>La app te avisa que hay una versión nueva, o búscala en Configuración, Licencia.</li><li>Descarga la 4.0 e instálala encima de la anterior.</li><li>Abre tus archivos. Abren igual, ya con la casa nueva.</li></ol></div></section>
+<section class="w v402"><h2>Domingo 4.0.2</h2><p class="fecha">25 de diciembre de 2026. Corrección de errores y ajustes. Se instala encima de la 4.0.</p>
+<ul><li><b>Guardar es más seguro.</b> Domingo nunca dice «Guardado» sin haberlo hecho, avisa si el archivo cambió fuera de la app y guarda una copia interna cada 15 segundos.</li>
+<li><b>Mundo lee tu libro.</b> «Usar los nombres de mi libro» encuentra a tus personajes y lugares, con sus escenas, y hace las fichas de una vez.</li>
+<li><b>Los diez estudios abiertos desde el inicio.</b> Si prefieres abrirlos uno a uno con tu constancia, se elige en Configuración, Apariencia.</li>
+<li><b>Nombrar es aparecer.</b> Un personaje mencionado en una escena ya cuenta en Presencia, Arcos y la línea de tiempo.</li>
+<li><b>Más claro al empezar.</b> Ir a sin escribir nada te ofrece ocho metas, cada taller termina en tu libro y Compilar sale en 15 × 23 cm por omisión.</li></ul></section>
 <div class="w">{nov}</div></main>
 <section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Escribe como si fuera domingo</h2><p>Gratis para quien ya tiene licencia. Tus archivos de antes abren igual.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar</a></div></div></section>'''
 pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, mapa del lugar, relaciones y familia en el tiempo de la historia, una sola mesa, corrección en el texto y compañeros nuevos.', novedades)
@@ -548,7 +554,7 @@ pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, map
 exec(open(os.path.join(os.path.dirname(__file__), 'guia.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- sitemap
-hoy = '2026-12-23'
+hoy = '2026-12-25'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in PAGS + ['lite/', 'instalar/'] if p != 'lite/' or True) + '</urlset>\n'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in dict.fromkeys(PAGS + ['instalar/'])) + '</urlset>\n'
 open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(sm)
