@@ -249,7 +249,7 @@ inicio = f'''<div class="noche">@BARRA@
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis</a><a class="btn g" data-lite href="@R@lite/">Probar en el navegador</a></div></div></section>
 
 <dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
- <div class="im"><img src="@R@img/d4/e-imprenta-escaleta.webp" alt="Domingo 4.0 en el estudio Imprenta" loading="lazy"></div>
+ <div class="im"><img src="@R@img/d4/e-aurora-rio.webp" alt="La Mesa de Don Quijote como un río de escenas en el estudio Aurora" width="1600" height="1000" loading="lazy"></div>
  <div class="tx"><h2 id="pop-t">Llega Domingo 4.0</h2><p class="sub">Diez estudios que cambian la forma de las herramientas, un mapa del lugar que se dibuja solo, relaciones y familias en el tiempo de tu historia y tres compañeros nuevos en pixel art. Si ya tienes Domingo, es gratis.</p>
  <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>'''
 pagina('', 'Domingo · Escribe como si fuera domingo', 'Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.', inicio, noche=True, extra_head=f'\n<link rel="stylesheet" href="{FUENTES_EST}">')
