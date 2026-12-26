@@ -47,7 +47,8 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
 
 /* Ventana de la app */
 .win{border-radius:var(--r3);overflow:hidden;box-shadow:var(--e3);background:var(--hoja);position:relative}
-.win img{width:100%}
+.win{align-self:start}
+.win img{display:block;width:100%;height:auto}
 .win.e2{box-shadow:var(--e2)}
 
 /* Barra */
@@ -249,7 +250,7 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
 .est-fila .per{font:400 15px/1.4 var(--fu);opacity:.75}
 .est-fila .fil{font:italic 400 19px/1.5 var(--fs);margin:0 0 16px;opacity:.9}
 .est-fila p{opacity:.88}
-.est-fila .pares{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.est-fila .pares{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .est-fila .pares .win:nth-child(2){margin-top:46px}
 .paleta{display:flex;gap:6px;margin-top:20px}.paleta i{width:26px;height:26px;border-radius:50%;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.2)}
 @media (max-width:900px){.est-fila .w,.est-fila .pares{grid-template-columns:1fr}.est-fila .pares .win:nth-child(2){margin-top:0}}
