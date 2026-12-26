@@ -437,11 +437,17 @@ details.extra summary{cursor:pointer;font:500 15.5px var(--fu)}
 .licencia label{display:block;font-size:13px;color:var(--mu);margin-bottom:6px}
 .licencia .campo{background:var(--pozo);border-radius:var(--r);box-shadow:inset 0 0 0 .5px var(--hair);padding:11px 12px;font:400 14px ui-monospace,Menlo,monospace;color:var(--tin2);margin-bottom:14px}
 @media (max-width:900px){.camino,.fichas{grid-template-columns:1fr}.paso .w{grid-template-columns:1fr;gap:20px}}
-.v402{margin-top:56px;padding-top:34px;border-top:.5px solid var(--hair)}
-.v402 h2{font:500 30px/1.2 var(--fs)}.v402 .fecha{color:var(--mu);font-size:15px;margin:6px 0 18px}
-.v402 ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;max-width:980px}
-.v402 li{color:var(--tin2);font-size:15.5px;line-height:1.55;padding-left:16px;border-left:2px solid var(--sen)}
-.v402 li b{display:block;color:var(--tinta);font:600 17px/1.3 var(--fs);margin-bottom:2px}
-@media (max-width:760px){.v402 ul{grid-template-columns:1fr}}
+.v41,.v402{margin-top:56px;padding-top:34px;border-top:.5px solid var(--hair)}
+.v41 h2,.v402 h2{font:500 30px/1.2 var(--fs)}.v41 .fecha,.v402 .fecha{color:var(--mu);font-size:15px;margin:6px 0 18px}
+.v41 ul,.v402 ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;max-width:980px}
+.v41 li,.v402 li{color:var(--tin2);font-size:15.5px;line-height:1.55;padding-left:16px;border-left:2px solid var(--sen)}
+.v41 li b,.v402 li b{display:block;color:var(--tinta);font:600 17px/1.3 var(--fs);margin-bottom:2px}
+@media (max-width:760px){.v41 ul,.v402 ul{grid-template-columns:1fr}}
 .pop .im img{aspect-ratio:16/8.6;object-fit:cover;object-position:50% 38%}
 @media (max-width:600px){.pop .im{padding:18px 18px 0}.pop .im img{aspect-ratio:4/3;object-position:18% 42%;width:100%;max-width:none}}
+.lead41{font:400 19px/1.6 var(--fs);max-width:40em;margin:0 0 26px}
+.tri41{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 30px}
+.tri41 figure{margin:0;background:transparent;box-shadow:none;border-radius:0;overflow:visible}
+.tri41 img{border-radius:var(--r3);box-shadow:var(--e2)}
+.tri41 figcaption{font:500 13.5px/1.3 var(--fu);color:var(--mu);margin-top:10px}
+@media (max-width:760px){.tri41{grid-template-columns:1fr}}

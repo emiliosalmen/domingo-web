@@ -115,10 +115,10 @@ const RETOS = {
   if (d && !R && window.DOMINGO_NOVEDADES && DOMINGO_NOVEDADES.activa) {
     d.querySelectorAll("[data-cerrar]").forEach(b => b.addEventListener("click", () => d.close()));
     d.addEventListener("click", e => { if (e.target === d) d.close(); });
-    let visto = false; try { visto = sessionStorage.getItem("pop-nov-40") === "1"; } catch (e) {}
+    let visto = false; try { visto = sessionStorage.getItem("pop-nov-41") === "1"; } catch (e) {}
     if (!visto || location.hash === "#prueba-novedades") setTimeout(() => {
       if (document.querySelector("dialog[open]")) return;
-      d.showModal(); try { sessionStorage.setItem("pop-nov-40", "1"); } catch (e) {}
+      d.showModal(); try { sessionStorage.setItem("pop-nov-41", "1"); } catch (e) {}
     }, 1600);
   }
 

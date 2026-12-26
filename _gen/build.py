@@ -249,9 +249,9 @@ inicio = f'''<div class="noche">@BARRA@
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis</a><a class="btn g" data-lite href="@R@lite/">Probar en el navegador</a></div></div></section>
 
 <dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
- <div class="im"><img src="@R@img/d4/e-aurora-rio.webp" alt="La Mesa de Don Quijote como un río de escenas en el estudio Aurora" width="1600" height="1000" loading="lazy"></div>
- <div class="tx"><h2 id="pop-t">Llega Domingo 4.0</h2><p class="sub">Diez estudios que cambian la forma de las herramientas, un mapa del lugar que se dibuja solo, relaciones y familias en el tiempo de tu historia y tres compañeros nuevos en pixel art. Si ya tienes Domingo, es gratis.</p>
- <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>'''
+ <div class="im"><img src="@R@img/d4/h-aurora.webp" alt="El Inicio del estudio Aurora con constelaciones que llegan con los días escritos" width="1600" height="1000" loading="lazy"></div>
+ <div class="tx"><h2 id="pop-t">Llega Domingo 4.1</h2><p class="sub">Tu estudio se va habitando. Cada día que escribes llega algo nuevo: una estrella de una constelación real, una letra del Quijote, una pieza del mosaico. Además, Misi con diez disfraces, música de YouTube y tu diario con varias emociones. Si ya tienes Domingo, es gratis.</p>
+ <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/#v41">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>'''
 pagina('', 'Domingo · Escribe como si fuera domingo', 'Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.', inicio, noche=True, extra_head=f'\n<link rel="stylesheet" href="{FUENTES_EST}">')
 
 # ---------------------------------------------------------------- FUNCIONES
@@ -388,7 +388,7 @@ precio = f'''<main id="contenido">
 </section>
 <section class="banda hoja" id="descargas"><div class="w">
  <div class="dos"><h2>Descargar Domingo</h2><p class="sub">Descárgala gratis y úsala catorce días. Al terminar, tus manuscritos siguen ahí para leer y exportar; para seguir escribiendo, compra tu licencia.</p></div>
- <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.2</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.2</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
+ <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.1.0</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.1.0</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
  <p style="margin-top:20px" class="chica">¿Primera vez? La <a class="enl" href="@R@instalar/">guía de instalación</a> explica el aviso de Mac y el de Windows. Sin instalar nada, prueba <a class="enl" data-lite href="@R@lite/">Domingo Lite</a>.</p>
 </div></section>
 <section class="banda"><div class="w"><h2 style="margin-bottom:10px">Antes de comprar</h2>
@@ -408,7 +408,7 @@ instalar = f"""<main id="contenido">
 
 <section class="paso banda hoja" id="descarga"><div class="w">
  <div><p class="num">Paso 1</p><h2>Descarga</h2><p class="sub" style="margin-top:14px">No necesitas clave para empezar. Si ya compraste, ten a la mano la clave de tu correo de compra.</p></div>
- <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.0.2</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.0.2</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
+ <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.1.0</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.1.0</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
  <p class="chica" style="margin-top:16px">Descarga Domingo solo desde domingo-app.com.mx o desde los enlaces de tu correo de compra.</p></div>
 </div></section>
 
@@ -540,6 +540,15 @@ novedades = f'''<main id="contenido"><section class="w cab"><h1>Domingo 4.0</h1>
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div>
 <div class="gratis-4"><div><b>Gratis si ya tienes Domingo</b><span>La 4.0 no se vuelve a pagar. Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</span></div>
 <ol><li>La app te avisa que hay una versión nueva, o búscala en Configuración, Licencia.</li><li>Descarga la 4.0 e instálala encima de la anterior.</li><li>Abre tus archivos. Abren igual, ya con la casa nueva.</li></ol></div></section>
+<section class="w v41" id="v41"><h2>Domingo 4.1, el estudio que se va habitando</h2><p class="fecha">26 de diciembre de 2026. Actualización gratis para quien ya tiene Domingo. Se instala encima de la 4.0.</p>
+<p class="lead41">Cada día que escribes 50 palabras en un estudio, el estudio gana algo. En Aurora llegan, una a una, las estrellas de diez constelaciones reales. En Imprenta se va componiendo la primera frase del Quijote, letra por letra. En Bauhaus crece un mosaico desde el centro. Los diez estudios tienen el suyo, y la cuenta viaja en tu archivo.</p>
+<div class="tri41"><figure class="win"><img src="@R@img/d4/h-aurora.webp" alt="Inicio de Aurora con constelaciones" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Aurora, de noche</figcaption></figure><figure class="win"><img src="@R@img/d4/h-imprenta.webp" alt="Inicio de Imprenta con la frase del Quijote componiéndose" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Imprenta</figcaption></figure><figure class="win"><img src="@R@img/d4/h-bauhaus.webp" alt="Inicio de Bauhaus con el mosaico" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Bauhaus</figcaption></figure></div>
+<ul><li><b>Un solo Inicio, el de tu estudio.</b> La app abre ahí, con lo último que escribiste detrás. El botón Estudio enseña los diez para compararlos.</li>
+<li><b>Misi con diez disfraces.</b> Uno por cada estudio que completas, en todas sus poses y con cualquier pelaje.</li>
+<li><b>La Salita, ordenada.</b> El cuarto, quién te acompaña y los muebles en un solo lugar. Cada compañero con su comida y su juguete.</li>
+<li><b>Música de YouTube.</b> YouTube y YouTube Music con controles y la lista de canciones, también desde la barra.</li>
+<li><b>Tu diario.</b> Varias emociones en una entrada y la luna en su fase exacta, a tu hora.</li>
+<li><b>Más a la medida de cada estudio.</b> El instructivo, los talleres y Markdown toman el color y la letra del estudio.</li></ul></section>
 <section class="w v402"><h2>Domingo 4.0.2</h2><p class="fecha">25 de diciembre de 2026. Corrección de errores y ajustes. Se instala encima de la 4.0.</p>
 <ul><li><b>Guardar es más seguro.</b> Domingo nunca dice «Guardado» sin haberlo hecho, avisa si el archivo cambió fuera de la app y guarda una copia interna cada 15 segundos.</li>
 <li><b>Mundo lee tu libro.</b> «Usar los nombres de mi libro» encuentra a tus personajes y lugares, con sus escenas, y hace las fichas de una vez.</li>
@@ -554,7 +563,7 @@ pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, map
 exec(open(os.path.join(os.path.dirname(__file__), 'guia.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- sitemap
-hoy = '2026-12-25'
+hoy = '2026-12-26'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in PAGS + ['lite/', 'instalar/'] if p != 'lite/' or True) + '</urlset>\n'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in dict.fromkeys(PAGS + ['instalar/'])) + '</urlset>\n'
 open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(sm)
