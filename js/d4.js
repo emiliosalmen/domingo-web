@@ -132,11 +132,14 @@ const RETOS = {
   }
 })();
 
-/* Yoshi se asoma cuando te detienes: diez segundos sin desplazar, mover el cursor, tocar ni teclear y su carro entra por la esquina.
-   Al primer movimiento corre a esconderse. Con movimiento reducido aparece sin animación. */
+/* Yoshi se asoma cuando te detienes: 45 segundos sin desplazar, mover el cursor, tocar ni teclear y su carro entra por la esquina.
+   Al primer movimiento corre a esconderse. Cada vez tarda más en volver (45 s, 2 min, 5 min) y sale tres veces por visita como mucho.
+   En el instructivo no sale, porque ahí se lee. Con movimiento reducido aparece sin animación. */
 (function () {
   const R = document.documentElement.dataset.raiz || "", img = n => R + "img/d4/sp/" + n + ".png";
-  const reducir = matchMedia("(prefers-reduced-motion: reduce)").matches, ESPERA = 10000, DUERME = 30000;
+  const reducir = matchMedia("(prefers-reduced-motion: reduce)").matches, PAUSAS = [45000, 120000, 300000], DUERME = 30000, MAX = 3;
+  if (/\/guia\//.test(location.pathname)) return;
+  let salidas = 0; try { salidas = +sessionStorage.getItem("yoshi-salidas") || 0; } catch (e) {}
   const y = document.createElement("div");
   y.className = "yoshi-quieto"; y.setAttribute("aria-hidden", "true");
   y.innerHTML = `<img class="carro-y" src="${img("objetos-lugares-carro")}" alt=""><img class="gato" src="${img("yoshi-poses-sentado")}" alt=""><div class="nota-y">Yoshi solo sale cuando te detienes</div>`;
@@ -146,11 +149,12 @@ const RETOS = {
   try { veces = +sessionStorage.getItem("yoshi-nota") || 0; } catch (e) {}
   function salir() {
     if (document.hidden || document.querySelector("dialog[open]")) return programar();
-    fuera = true; y.classList.remove("huye"); y.classList.add("llega");
+    fuera = true; salidas++; try { sessionStorage.setItem("yoshi-salidas", salidas); } catch (e) {}
+    y.classList.remove("huye"); y.classList.add("llega");
     t2 = setTimeout(() => {
       y.classList.add("sale");
       if (veces < 2) { nota.classList.add("ver"); veces++; try { sessionStorage.setItem("yoshi-nota", veces); } catch (e) {} }
-      t3 = setTimeout(() => { if (fuera) { gato.src = img("yoshi-poses-durmiendo"); gato.style.width = "56px"; nota.classList.remove("ver"); } }, DUERME - ESPERA);
+      t3 = setTimeout(() => { if (fuera) { gato.src = img("yoshi-poses-durmiendo"); gato.style.width = "56px"; nota.classList.remove("ver"); } }, DUERME);
     }, reducir ? 0 : 1100);
   }
   function esconder() {
@@ -159,7 +163,7 @@ const RETOS = {
     y.classList.add("huye"); y.classList.remove("sale"); nota.classList.remove("ver");
     setTimeout(() => { if (!fuera) y.classList.remove("llega", "huye"); }, reducir ? 0 : 700);
   }
-  function programar() { clearTimeout(t1); t1 = setTimeout(salir, ESPERA); }
+  function programar() { clearTimeout(t1); if (salidas >= MAX) return; t1 = setTimeout(salir, PAUSAS[Math.min(salidas, PAUSAS.length - 1)]); }
   ["scroll", "pointermove", "pointerdown", "keydown", "touchstart", "wheel"].forEach(ev => addEventListener(ev, () => { esconder(); programar(); }, { passive: true }));
   programar();
   window.__yoshi = { salir, esconder };
