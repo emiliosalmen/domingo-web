@@ -87,28 +87,35 @@ def sp(nombre, ancho, alt='', cls=''):
 
 # ---------------------------------------------------------------- datos compartidos
 AREAS = [
-    dict(id='escribir', n='Escribir', img='w-editor', img2='w-carriles', alt='El editor de Domingo con la estructura y el inspector',
-         t='Escribir con todo a la mano', s='La hoja al centro, tu libro a la izquierda y la ficha de cada escena a la derecha. Cuando quieres ver el libro desde arriba, la Mesa junta Corcho, Esquema y Carriles.',
+    dict(id='escribir', n='Escribir', img='w-editor', img2='w-cuarto', alt='El editor de Domingo con la estructura y el inspector',
+         t='Escribir con todo a la mano', s='La hoja al centro, tu libro a la izquierda y la ficha de cada escena a la derecha. Detrás de la hoja, el cuarto de tu estudio con su ruido, y si quieres, una máquina de escribir que suena.',
          h=[('Editor', 'Formato, comentarios al margen y marcas que viven sobre la palabra.', 'formato'),
             ('Mesa', 'Corcho, Esquema y Carriles comparten lo que eliges.', 'vistas'),
             ('Comentarios', 'Notas atadas a un pasaje, sin ensuciar el texto.', 'comentarios'),
             ('Pantalla dividida', 'Escribe mirando tus notas, un mapa o un PDF.', 'division'),
             ('Captura rápida y mango', 'Anota la idea al vuelo y rompe el bloqueo.', 'captura'),
-            ('Sin distracciones', 'Máquina de escribir y pantalla completa.', 'concentracion'),
+            ('Máquina de escribir', 'Diez máquinas, una por estudio, con su sonido. Al llenar la hoja entra otra.', 'concentracion'),
+            ('El cuarto suena', 'Detrás de la hoja, la chimenea, la lluvia o el muelle, y tú mezclas lo que se oye.', 'cuarto'),
+            ('Chats, cartas y noticias', 'Escribe una diagonal en un renglón vacío y el mensaje se ve como mensaje, dentro de la escena.', 'objetos'),
+            ('Sinónimos', 'La otra palabra en el género, el número y el tiempo de la tuya.', 'sinonimos'),
+            ('Una cita para compartir', 'Selecciona una frase y sale como imagen con la letra de tu estudio.', 'citas'),
             ('Buscar y reemplazar', 'En la escena o en todo el libro.', 'buscar'),
             ('Ir a', 'Llega a cualquier escena, vista o acción en dos segundos.', 'atajos'),
             ('Metas, si te ayudan', 'Mide tu avance o apágalo; nada te califica.', 'metas')]),
-    dict(id='mundo', n='Mundo', img='w-geografico', img2='w-familia', alt='Mapa del lugar de La casa del faro',
-         t='Un mundo que se dibuja solo', s='Pintas tierra, agua y bosque, y el mapa se traza con la cartografía de tu estudio. Relaciones, Familia y Línea de tiempo saben en qué momento del libro estás.',
+    dict(id='mundo', n='Mundo', img='w-geografico', img2='w-atlas', alt='Mapa del lugar de La casa del faro',
+         t='Un mundo que se dibuja solo', s='Pintas tierra, agua y bosque, y el mapa se traza con la cartografía de tu estudio. Relaciones, Familia y Línea de tiempo saben en qué momento del libro estás, y el atlas lo junta todo en un volumen.',
          h=[('Mapa del lugar', 'Terreno, treinta sellos ilustrados y rutas que salen de tus escenas.', 'geografico'),
             ('Relaciones', 'Lazos con tipo, fuerza, dirección y capítulo.', 'relaciones'),
             ('Familia', 'El árbol en el año de la historia, con edades al día.', 'familia'),
             ('Línea de tiempo', 'Un carril por personaje y el orden de lectura abajo.', 'tiempo'),
             ('Etiquetas', 'Los nombres de tu texto se vuelven personajes, lugares y objetos.', 'etiquetas'),
-            ('Lenguas inventadas', 'Sonidos, diccionario, gramática y traductor.', 'lenguas')]),
-    dict(id='relato', n='Relato', img='w-tramas', img2='w-guion', alt='Tramas y tensión de La casa del faro',
+            ('Lenguas inventadas', 'Sonidos, diccionario, gramática y traductor.', 'lenguas'),
+            ('Fichas que preguntan', 'Doce plantillas para lugares, objetos, oficios y criaturas, contestadas con frases de tu libro.', 'fichas'),
+            ('Atlas de tu mundo', 'Tu mapa, tu gente, tus palabras y lo que pasó, en un volumen aparte y sin adelantos si lo pides.', 'atlas')]),
+    dict(id='relato', n='Relato', img='w-tramas', img2='w-secretos', alt='Tramas y tensión de La casa del faro',
          t='La forma de tu historia, a la vista', s='La curva de tensión arriba y los hilos de cada trama abajo, sobre las mismas escenas. Lo que abres y no cierras te lo dice antes de que lo diga un lector.',
          h=[('Tramas y tensión', 'La intensidad de cada escena y los hilos que abres, avanzas y cierras.', 'tramas'),
+            ('Secretos', 'Quién sabe qué en cada capítulo. Si alguien escucha lo que aún no sabe, te lo dice al margen.', 'secretos'),
             ('Arcos de personaje', 'Qué quiere, qué necesita y cómo cambia.', 'arcos'),
             ('Ramas y variantes', 'Flashbacks, líneas paralelas y finales alternos.', 'ramas'),
             ('Guion y teatro', 'Formato de cine, series y teatro, con quien calla demasiado.', 'guion'),
@@ -120,8 +127,19 @@ AREAS = [
             ('Nombres', 'Erratas y parecidos entre personajes que comparten escena.', 'nombres'),
             ('Poesía', 'Sílabas, medida de cada verso, estrofas y rima.', 'poesia'),
             ('Versiones', 'Reescribe sabiendo que puedes volver.', 'versiones'),
-            ('Colaborar', 'Manda tu texto a quien no usa Domingo y recibe sus notas.', 'revision-externa')]),
-    dict(id='estudio', n='Estudio', img='w-academico', img2='w-editorial', alt='Modo académico con la tesis y las fichas',
+            ('Colaborar', 'Manda tu texto a quien no usa Domingo y recibe sus notas.', 'revision-externa'),
+            ('Marcapáginas', 'Tus lectores leen en su navegador y marcan dónde se detuvieron, se engancharon o se perdieron.', 'marcapaginas'),
+            ('Las palabras que más usas', 'Tus muletillas a la vista, con un clic a cada aparición.', 'estilo')]),
+    dict(id='libro', n='Libro', img='w-libro', img2='w-imprenta', alt='El libro de La casa del faro con el estilo de su estudio',
+         t='Del manuscrito al libro impreso', s='Diez libros, uno por estudio, con su letra, su apertura y sus adornos. La prueba de imprenta marca lo que falta cerrar y la portada sale completa, con su lomo a la medida.',
+         h=[('El libro de tu estudio', 'Diez estilos de libro con tus ilustraciones. Compara dos lado a lado.', 'compilar'),
+            ('Prueba de imprenta', 'El libro en pliegos, con renglones sueltos e imágenes chicas marcados a lápiz.', 'compilar'),
+            ('Portada y lomo', 'Contraportada, lomo y frente en una hoja, a la medida de Amazon KDP.', 'compilar'),
+            ('PDF, ePub y Word', 'El mismo libro en los tres formatos, con su letra y sus títulos.', 'compilar'),
+            ('El sello del libro', 'Un dibujo que se traza con tus meses de escritura y va en la última página.', 'sello'),
+            ('Preparar tu libro', 'Datos de la edición, índice, dedicatoria y apéndices.', 'editorial'),
+            ('Publicar por entregas', 'Un calendario para soltar tu libro capítulo por capítulo.', 'publicar')]),
+    dict(id='estudio', n='Académico', img='w-academico', img2='w-editorial', alt='Modo académico con la tesis y las fichas',
          t='Para tu tesis, tu ensayo o tu investigación', s='Lee tus fuentes dentro de la app, subraya y la ficha se crea sola. Arrastra la cita al texto y Domingo arma la bibliografía.',
          h=[('Modo estudio', 'Domingo para ensayos, tesis y trabajos académicos.', 'modoestudio'),
             ('PDF al lado', 'Subrayar crea ficha; arrastrar inserta la cita.', 'investigacion'),
@@ -135,7 +153,8 @@ AREAS = [
             ('Hábito y semana', 'Tu constancia mirada con amabilidad; descansar no rompe la racha.', 'semana-habito'),
             ('Inspiración', 'Imágenes, frases y sonidos que dicen en qué escena se usaron.', 'inspiracion'),
             ('Línea de vida', 'Tus hitos y las personas que importan en un solo eje.', 'linea-vida'),
-            ('Planes y metas', 'Proyectos con pasos pequeños, sin culpa.', 'planes')]),
+            ('Planes y metas', 'Proyectos con pasos pequeños, sin culpa.', 'planes'),
+            ('Tu estudio se habita', 'Cada día escrito deja algo nuevo en el cuarto de tu estudio.', 'estudios')]),
 ]
 
 ESTUDIOS = [
@@ -176,7 +195,7 @@ def vestir(titulo, ver_mas=True):
 
 
 # ---------------------------------------------------------------- INICIO
-REC = json.dumps([{'id': a['id'], 'n': a['n'], 'img': a['img'], 'alt': a['alt'], 'h': [[t, d] for t, d, _ in a['h'][:3]]} for a in AREAS], ensure_ascii=False)
+REC = json.dumps([{'id': a['id'], 'n': a['n'], 'img': a['img'], 'alt': a['alt'], 'h': [[t, d] for t, d, _ in a['h'][:3]]} for a in AREAS if a['id'] != 'libro'], ensure_ascii=False)
 OBRAS = [('o1', 'mapa', 'Un mapa', 'La casa del faro'), ('o2', 'poema', 'Un poema medido', 'Lo que quedó'), ('o3', 'familia', 'Un árbol familiar', 'La casa del faro'),
          ('o4', 'guion', 'Una obra de teatro', 'La vida es sueño'), ('o5', 'diario', 'Un diario', 'Martes 22 de diciembre'), ('o6', 'saga', 'Una saga en su estante', 'Don Quijote'),
          ('o7', 'libro', 'Un libro listo', 'Don Quijote'), ('o8', 'corcho', 'Un reparto en el corcho', 'Don Quijote')]
@@ -272,6 +291,7 @@ for a in AREAS:
 funciones = f'''<main id="contenido">
 <section class="w cab"><h1>Todo tu oficio en un solo archivo</h1><p class="sub">Domingo junta el texto, el mundo de tu historia, la revisión, tus fuentes y tu diario. Cada herramienta enlaza a su página del instructivo, con pasos e imágenes.</p>
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis · 14 días</a><a class="btn s" data-lite href="@R@lite/">Probar Domingo Lite</a></div></section>
+<section class="w nuevo43"><h2>Lo nuevo</h2><p class="sub">De la 4.1 a la 4.3: cartas y chats dentro de la escena, secretos, fichas, un atlas de tu mundo, el sello de tu libro y un estudio que se va habitando.</p><div class="nvs"><a class="nv" href="@R@guia/objetos/">{win('w-objetos', 'Chats y cartas en la escena')}<span>Chats y cartas en la escena</span></a><a class="nv" href="@R@guia/secretos/">{win('w-secretos', 'Secretos')}<span>Secretos</span></a><a class="nv" href="@R@guia/fichas/">{win('w-fichas', 'Fichas que preguntan')}<span>Fichas que preguntan</span></a><a class="nv" href="@R@guia/atlas/">{win('w-atlas-lineas', 'El atlas en Bauhaus')}<span>El atlas en Bauhaus</span></a><a class="nv" href="@R@guia/sello/">{win('w-sello', 'El sello del libro')}<span>El sello del libro</span></a><a class="nv" href="@R@guia/citas/">{win('w-citas', 'Una cita para compartir')}<span>Una cita para compartir</span></a><a class="nv" href="@R@guia/concentracion/">{win('w-maquina', 'Máquina de escribir')}<span>Máquina de escribir</span></a><a class="nv" href="@R@guia/estudios/">{win('w-habitar', 'Tu estudio se habita')}<span>Tu estudio se habita</span></a></div></section>
 <nav class="subnav" aria-label="Secciones"><div class="w"><div class="seg">{subnav}</div></div></nav>
 {areas}
 <section class="area" id="talleres"><div class="w">
@@ -281,12 +301,12 @@ funciones = f'''<main id="contenido">
 </div></section>
 <section class="area" id="archivo"><div class="w">
  <div class="area-cab"><div><div class="cual">Tu archivo</div><h2>Tuyo, sin nube y sin cuenta</h2></div><p class="sub">Todo tu libro vive en un archivo .mingo que tú guardas donde quieras. Domingo hace copias al guardar y trae lo que ya escribiste en otra app.</p></div>
- <div class="dupla">{win('w-compilar', 'Compilar el libro con páginas reales')}{win('w-configuracion', 'Configuración', 'e2')}</div>
+ <div class="dupla">{win('w-portada', 'Portada completa con lomo')}{win('w-configuracion', 'Configuración', 'e2')}</div>
  <div class="herr"><a href="@R@guia/compilar/"><b>Compilar y exportar</b><span>Páginas reales antes de exportar a PDF, Word o ePub.</span></a><a href="@R@guia/convertir/"><b>Convertir de otra app</b><span>Word, PDF, texto o Scrivener, con capítulos y personajes.</span></a><a href="@R@guia/copias/"><b>Copias de seguridad</b><span>Automáticas, y se recuperan por fecha.</span></a><a href="@R@guia/guardar/"><b>Archivos .mingo</b><span>Un formato abierto; nadie más lo necesita para abrirlo.</span></a><a href="@R@guia/nube/"><b>Nube y rescate</b><span>Guarda en tu nube y recupera tu texto.</span></a><a href="@R@guia/publicar/"><b>Publicar entradas</b><span>Calendario y salida para tu blog o boletín.</span></a></div>
 </div></section>
 </main>
 <section class="cierre"><div class="w"><img src="@R@img/d4/logo-pelaje.png" alt="" width="96" height="60"><h2>Pruébalo con tu propio texto</h2><p>Catorce días con todo. Después, $<span data-precio>499</span> MXN una sola vez.</p><div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis</a></div></div></section>'''
-pagina('funciones/', 'Funciones · Domingo', 'Todas las herramientas de Domingo: escribir, mundo, relato, revisar, estudio y vida, en un solo archivo.', funciones)
+pagina('funciones/', 'Funciones · Domingo', 'Todas las herramientas de Domingo: escribir, mundo, relato, revisar, libro, estudio y vida, en un solo archivo.', funciones)
 
 # ---------------------------------------------------------------- ESTUDIOS
 filas = ''
