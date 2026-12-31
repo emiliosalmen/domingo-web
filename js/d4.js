@@ -115,10 +115,10 @@ const RETOS = {
   if (d && !R && window.DOMINGO_NOVEDADES && DOMINGO_NOVEDADES.activa) {
     d.querySelectorAll("[data-cerrar]").forEach(b => b.addEventListener("click", () => d.close()));
     d.addEventListener("click", e => { if (e.target === d) d.close(); });
-    let visto = false; try { visto = sessionStorage.getItem("pop-nov-41") === "1"; } catch (e) {}
+    let visto = false; try { visto = sessionStorage.getItem("pop-nov-43") === "1"; } catch (e) {}
     if (!visto || location.hash === "#prueba-novedades") setTimeout(() => {
       if (document.querySelector("dialog[open]")) return;
-      d.showModal(); try { sessionStorage.setItem("pop-nov-41", "1"); } catch (e) {}
+      d.showModal(); try { sessionStorage.setItem("pop-nov-43", "1"); } catch (e) {}
     }, 1600);
   }
 
@@ -213,3 +213,12 @@ const RETOS = {
   }
   requestAnimationFrame(paso);
 })();
+
+/* Tráiler: el póster con su botón; al pulsar arranca con controles nativos. Un solo video suena a la vez. */
+document.querySelectorAll(".trailer").forEach(t => {
+  const v = t.querySelector("video"), b = t.querySelector(".play");
+  if (!v || !b) return;
+  b.addEventListener("click", () => { t.classList.add("va"); v.controls = true; v.play().catch(() => {}); v.focus(); });
+  v.addEventListener("play", () => { t.classList.add("va"); v.controls = true; document.querySelectorAll(".trailer video").forEach(o => { if (o !== v) o.pause(); }); });
+});
+document.querySelectorAll("[data-cerrar-ir]").forEach(a => a.addEventListener("click", () => { const d = a.closest("dialog"); d && d.close(); }));

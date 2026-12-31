@@ -451,3 +451,17 @@ details.extra summary{cursor:pointer;font:500 15.5px var(--fu)}
 .tri41 img{border-radius:var(--r3);box-shadow:var(--e2)}
 .tri41 figcaption{font:500 13.5px/1.3 var(--fu);color:var(--mu);margin-top:10px}
 @media (max-width:760px){.tri41{grid-template-columns:1fr}}
+.ver .dos{margin-bottom:34px}
+.trailer{position:relative;border-radius:var(--r3);overflow:hidden;background:#000;box-shadow:0 0 0 .5px rgba(255,253,248,.16),0 40px 80px -30px #000;aspect-ratio:16/9}
+.trailer video{display:block;width:100%;height:100%;object-fit:cover;max-width:none}
+.trailer .play{position:absolute;left:24px;bottom:24px;display:flex;align-items:center;gap:12px;padding:10px 20px 10px 10px;border:0;border-radius:999px;cursor:pointer;color:#FFFDF8;background:rgba(28,25,21,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 .5px rgba(255,253,248,.2),0 14px 34px -12px rgba(0,0,0,.7);font:inherit;transition:background .2s}
+.trailer .play span{width:52px;height:52px;flex:none;border-radius:50%;background:var(--sen);display:grid;place-items:center}
+.trailer .play span::after{content:"";border-left:17px solid #FFFDF8;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.trailer .play:hover{background:rgba(28,25,21,.92)}
+.trailer .play b{font:600 17px/1.2 var(--fu)}.trailer .play i{font:500 14px/1 var(--fu);font-style:normal;opacity:.7}
+.trailer .play:focus-visible{outline:3px solid var(--sen);outline-offset:-6px}
+.trailer.va .play{display:none}
+.al-trailer{color:inherit;text-decoration:underline;text-underline-offset:3px;margin-left:6px;white-space:nowrap}
+.v43 .trailer{margin:0 0 30px;max-width:980px}
+.nota43{font-size:14.5px;color:var(--mu);max-width:44em;margin-top:22px}
+@media (max-width:600px){.trailer .play{left:12px;bottom:12px;padding:6px 14px 6px 6px;gap:9px}.trailer .play span{width:38px;height:38px}.trailer .play span::after{border-left-width:13px;border-top-width:8px;border-bottom-width:8px;margin-left:4px}.trailer .play b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.trailer .play i{font-size:12.5px}}

@@ -188,12 +188,17 @@ inicio = f'''<div class="noche">@BARRA@
  <div><h1>Escribe como si fuera <i>domingo</i></h1>
   <p class="lead">Un estudio cálido para tu novela, tu tesis, tu guion o tu diario. Prende la lámpara, abre tu archivo y escribe con tu propia voz, acompañado.</p>
   <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis · 14 días</a><a class="btn g" data-lite href="@R@lite/">Probar Domingo Lite</a></div>
-  <p class="peq">Mac y Windows. Después, $<span data-precio>499</span> MXN una sola vez.</p></div>
+  <p class="peq">Mac y Windows. Después, $<span data-precio>499</span> MXN una sola vez. <a class="al-trailer" href="#trailer">Ver el tráiler, 2 min</a></p></div>
  <div class="luz"><div class="detras"></div>{win('e-clasico-sepia', 'La app de Domingo con una escena abierta', lazy=False)}</div>
 </section>
 <div class="piso"></div>
 <div class="caminan" aria-hidden="true"><div class="cam" data-c="misi"></div><div class="cam" data-c="domingo"></div><div class="cam" data-c="yoshi"></div></div>
 </div>
+
+<section class="banda lam ver" id="trailer"><div class="w">
+ <div class="dos"><h2>Una historia, diez cuartos</h2><p class="sub">La casa del faro pasa por los diez estudios de Domingo 4.3. Todo lo que ves es la app de verdad, grabada cuadro por cuadro. Sin voz, con música original.</p></div>
+ <div class="trailer"><video id="video-43" src="@R@video/trailer-4-3.mp4" poster="@R@video/trailer-4-3.webp" preload="none" playsinline width="1920" height="1080" aria-label="Tráiler de Domingo 4.3"></video><button class="play" type="button" aria-label="Ver el tráiler"><span></span><b>Ver el tráiler</b><i>2:22</i></button></div>
+</div></section>
 
 <section class="banda hoja"><div class="w" id="recorrido" data-s='{esc(REC)}'>
  <div class="dos"><h2>Así se escribe en Domingo</h2><p class="sub">Seis secciones, un solo archivo. Lo que antes vivía en cuadernos, carpetas y notas sueltas ahora tiene su lugar. Cambia de sección como en la app.</p></div>
@@ -249,9 +254,9 @@ inicio = f'''<div class="noche">@BARRA@
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis</a><a class="btn g" data-lite href="@R@lite/">Probar en el navegador</a></div></div></section>
 
 <dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
- <div class="im"><img src="@R@img/d4/h-aurora.webp" alt="El Inicio del estudio Aurora con constelaciones que llegan con los días escritos" width="1600" height="1000" loading="lazy"></div>
- <div class="tx"><h2 id="pop-t">Llega Domingo 4.1</h2><p class="sub">Tu estudio se va habitando. Cada día que escribes llega algo nuevo: una estrella de una constelación real, una letra del Quijote, una pieza del mosaico. Además, Misi con diez disfraces, música de YouTube y tu diario con varias emociones. Si ya tienes Domingo, es gratis.</p>
- <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/#v41">Ver lo nuevo</a><button class="btn s" data-cerrar>Seguir aquí</button></div></div></dialog>'''
+ <div class="im"><img src="@R@video/trailer-4-3.webp" alt="Domingo, un estudio de escritura para Mac y Windows" width="1600" height="900" loading="lazy"></div>
+ <div class="tx"><h2 id="pop-t">Llega Domingo 4.3</h2><p class="sub">Tu novela ya sabe quién sabe qué. Domingo 4.3 guarda los secretos de tu historia, arma el atlas de tu mundo y deja tu libro listo para la imprenta. Si ya tienes Domingo, es gratis.</p>
+ <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@#trailer" data-cerrar-ir>Ver el tráiler</a><a class="btn s" href="@R@novedades/#v43">Ver lo nuevo</a></div></div></dialog>'''
 pagina('', 'Domingo · Escribe como si fuera domingo', 'Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.', inicio, noche=True, extra_head=f'\n<link rel="stylesheet" href="{FUENTES_EST}">')
 
 # ---------------------------------------------------------------- FUNCIONES
@@ -388,7 +393,7 @@ precio = f'''<main id="contenido">
 </section>
 <section class="banda hoja" id="descargas"><div class="w">
  <div class="dos"><h2>Descargar Domingo</h2><p class="sub">Descárgala gratis y úsala catorce días. Al terminar, tus manuscritos siguen ahí para leer y exportar; para seguir escribiendo, compra tu licencia.</p></div>
- <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.1.0</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.1.0</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
+ <div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.3.0</em></b><span>macOS 13 o posterior, Apple y también Intel</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.3.0</em></b><span>Windows 10 u 11 de 64 bits</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0.</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0.</span></div></a></div>
  <p style="margin-top:20px" class="chica">¿Primera vez? La <a class="enl" href="@R@instalar/">guía de instalación</a> explica el aviso de Mac y el de Windows. Sin instalar nada, prueba <a class="enl" data-lite href="@R@lite/">Domingo Lite</a>.</p>
 </div></section>
 <section class="banda"><div class="w"><h2 style="margin-bottom:10px">Antes de comprar</h2>
@@ -408,7 +413,7 @@ instalar = f"""<main id="contenido">
 
 <section class="paso banda hoja" id="descarga"><div class="w">
  <div><p class="num">Paso 1</p><h2>Descarga</h2><p class="sub" style="margin-top:14px">No necesitas clave para empezar. Si ya compraste, ten a la mano la clave de tu correo de compra.</p></div>
- <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.1.0</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.1.0</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
+ <div><div class="descargas"><a class="descarga" id="descarga-mac" href="#">{SVG_MAC}<div><b>Domingo para Mac <em>v4.3.0</em></b><span>macOS 13 o posterior, Apple o Intel. Archivo .dmg</span></div></a><a class="descarga" id="descarga-win" href="#">{SVG_WIN}<div><b>Domingo para Windows <em>v4.3.0</em></b><span>Windows 10 u 11 de 64 bits. Archivo .exe</span></div></a><a class="descarga classic" id="descarga-classic" href="#">{SVG_MAC}<div><b>Domingo Classic para Mac <em>v3.1.3</em></b><span>Para macOS 11 y 12. Usa la misma licencia que la 4.0. Archivo .dmg</span></div></a><a class="descarga classic" id="descarga-classic-win" href="#">{SVG_WIN}<div><b>Domingo Classic para Windows <em>v3.1.3</em></b><span>Para Windows 10 u 11. Usa la misma licencia que la 4.0. Archivo .exe</span></div></a></div>
  <p class="chica" style="margin-top:16px">Descarga Domingo solo desde domingo-app.com.mx o desde los enlaces de tu correo de compra.</p></div>
 </div></section>
 
@@ -540,6 +545,13 @@ novedades = f'''<main id="contenido"><section class="w cab"><h1>Domingo 4.0</h1>
 <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar la 4.0</a><a class="btn s" href="@R@guia/">Ver el instructivo</a></div>
 <div class="gratis-4"><div><b>Gratis si ya tienes Domingo</b><span>La 4.0 no se vuelve a pagar. Tu licencia, tus manuscritos y tus ajustes siguen como estaban.</span></div>
 <ol><li>La app te avisa que hay una versión nueva, o búscala en Configuración, Licencia.</li><li>Descarga la 4.0 e instálala encima de la anterior.</li><li>Abre tus archivos. Abren igual, ya con la casa nueva.</li></ol></div></section>
+<section class="w v41 v43" id="v43"><h2>Domingo 4.3, tu novela ya sabe quién sabe qué</h2><p class="fecha">30 de diciembre de 2026. Actualización gratis para Mac y Windows. Se instala encima.</p>
+<p class="lead41">Domingo 4.3 guarda los secretos de tu historia, arma el atlas de tu mundo y deja tu libro listo para la imprenta.</p>
+<div class="trailer"><video id="video-43" src="@R@video/trailer-4-3.mp4" poster="@R@video/trailer-4-3.webp" preload="none" playsinline width="1920" height="1080" aria-label="Tráiler de Domingo 4.3"></video><button class="play" type="button" aria-label="Ver el tráiler"><span></span><b>Ver el tráiler</b><i>2:22</i></button></div>
+<ul><li><b>Diez libros, uno por estudio.</b> La letra, la apertura, el separador y la capital de cada estudio, con tus ilustraciones. En PDF, ePub y Word.</li><li><b>Antes de imprimir.</b> El libro en pliegos, con lo que falta cerrar marcado a lápiz. Y la portada abierta, con su lomo a la medida de Amazon KDP.</li><li><b>Lo que se escriben tus personajes.</b> Un chat, un correo, una carta, una nota, una noticia o un expediente con partes tachadas, dentro de la escena. Escribe una diagonal en un renglón vacío y elige.</li><li><b>Secretos.</b> Quién lo sabe, quién sospecha y quién está equivocado, capítulo por capítulo. Si alguien está en una escena donde se habla de algo que todavía no sabe, Domingo te lo dice al margen.</li><li><b>Un mundo que pregunta.</b> Doce plantillas de preguntas para tus lugares, objetos, oficios y criaturas, que se contestan con frases de tu libro.</li><li><b>Quien te lee, deja su marca.</b> Dónde se detuvo, dónde se enganchó y dónde se perdió. Lee en su navegador, sin instalar nada.</li><li><b>Tu sello y tu atlas.</b> Un sello que se traza con tus meses de escritura y puede ir en la última página. Y un atlas de tu mundo que se arma solo, sin adelantos para quien no ha terminado.</li><li><b>También.</b> Las palabras que más usas en Revisar, un taller nuevo para practicar, Don Quijote y La casa del faro con secretos y fichas, y escenas largas más rápidas.</li></ul>
+<p class="nota43">Si usas dos computadoras, actualiza las dos. Un manuscrito con cartas, chats o ilustraciones se abre en la 4.1 solo para leer; en la 4.2 se abre completo y las cartas se ven como renglones comunes.</p></section>
+<section class="w v41" id="v42"><h2>Domingo 4.2, tu estudio con todo y ruido</h2><p class="fecha">28 de diciembre de 2026. Una máquina de escribir para cada estudio, un cuarto que se oye y sinónimos que saben cómo estás hablando.</p>
+<ul><li><b>Diez máquinas de escribir.</b> Cada estudio tiene la suya: Constante en Clásico, Remiendo en Wabi Sabi, Marejada en Bohemio, Desvelo en Aurora. Ninguna suena igual. Al llenar una hoja entra otra.</li><li><b>Un cuarto detrás de la hoja.</b> La biblioteca con chimenea, el jardín con lluvia, el muelle, el café, la noche abierta. Cada cuarto con su sonido y tú decides cuánto se oye.</li><li><b>La otra palabra.</b> Los sinónimos llegan en el género, el número y el tiempo de la palabra que tenías, y te dicen cuántas veces ya la usaste.</li><li><b>Una frase para enseñar.</b> Selecciona una línea y sale como imagen, con la letra y el papel de tu estudio.</li></ul></section>
 <section class="w v41" id="v41"><h2>Domingo 4.1, el estudio que se va habitando</h2><p class="fecha">26 de diciembre de 2026. Actualización gratis para quien ya tiene Domingo. Se instala encima de la 4.0.</p>
 <p class="lead41">Cada día que escribes 50 palabras en un estudio, el estudio gana algo. En Aurora llegan, una a una, las estrellas de diez constelaciones reales. En Imprenta se va componiendo la primera frase del Quijote, letra por letra. En Bauhaus crece un mosaico desde el centro. Los diez estudios tienen el suyo, y la cuenta viaja en tu archivo.</p>
 <div class="tri41"><figure class="win"><img src="@R@img/d4/h-aurora.webp" alt="Inicio de Aurora con constelaciones" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Aurora, de noche</figcaption></figure><figure class="win"><img src="@R@img/d4/h-imprenta.webp" alt="Inicio de Imprenta con la frase del Quijote componiéndose" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Imprenta</figcaption></figure><figure class="win"><img src="@R@img/d4/h-bauhaus.webp" alt="Inicio de Bauhaus con el mosaico" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Bauhaus</figcaption></figure></div>
@@ -563,7 +575,7 @@ pagina('novedades/', 'Lo nuevo en Domingo 4.0', 'Domingo 4.0: diez estudios, map
 exec(open(os.path.join(os.path.dirname(__file__), 'guia.py'), encoding='utf-8').read())
 
 # ---------------------------------------------------------------- sitemap
-hoy = '2026-12-26'
+hoy = '2026-12-30'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in PAGS + ['lite/', 'instalar/'] if p != 'lite/' or True) + '</urlset>\n'
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITIO}{p}</loc><lastmod>{hoy}</lastmod></url>\n' for p in dict.fromkeys(PAGS + ['instalar/'])) + '</urlset>\n'
 open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(sm)
