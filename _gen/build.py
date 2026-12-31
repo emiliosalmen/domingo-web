@@ -207,7 +207,7 @@ inicio = f'''<div class="noche">@BARRA@
  <div><h1>Escribe como si fuera <i>domingo</i></h1>
   <p class="lead">Un estudio cálido para tu novela, tu tesis, tu guion o tu diario. Prende la lámpara, abre tu archivo y escribe con tu propia voz, acompañado.</p>
   <div class="acc"><a class="btn p" href="@R@precio/#descargas">Descargar gratis · 14 días</a><a class="btn g" data-lite href="@R@lite/">Probar Domingo Lite</a></div>
-  <p class="peq">Mac y Windows. Después, $<span data-precio>499</span> MXN una sola vez. <a class="al-trailer" href="#trailer">Ver el tráiler, 2 min</a></p></div>
+  <p class="peq">Mac y Windows. Después, $<span data-precio>499</span> MXN una sola vez. <a class="al-trailer" href="#trailer">Ver el tráiler, 3 min</a></p></div>
  <div class="luz"><div class="detras"></div>{win('e-clasico-sepia', 'La app de Domingo con una escena abierta', lazy=False)}</div>
 </section>
 <div class="piso"></div>
@@ -215,8 +215,8 @@ inicio = f'''<div class="noche">@BARRA@
 </div>
 
 <section class="banda lam ver" id="trailer"><div class="w">
- <div class="dos"><h2>Una historia, diez cuartos</h2><p class="sub">La casa del faro pasa por los diez estudios de Domingo 4.3. Todo lo que ves es la app de verdad, grabada cuadro por cuadro. Sin voz, con música original.</p></div>
- <div class="trailer"><video id="video-43" src="@R@video/trailer-4-3.mp4" poster="@R@video/trailer-4-3.webp" preload="none" playsinline width="1920" height="1080" aria-label="Tráiler de Domingo 4.3"></video><button class="play" type="button" aria-label="Ver el tráiler"><span></span><b>Ver el tráiler</b><i>2:22</i></button></div>
+ <div class="dos"><h2>Todo tu libro en un solo lugar</h2><p class="sub">Diez escritores, diez estudios y un libro que se termina. Todo lo que ves es Domingo de verdad, y la voz es de Emilio, quien lo hace.</p></div>
+ <div class="trailer"><video id="video-domingo" src="@R@video/trailer-domingo.mp4" poster="@R@video/trailer-domingo.webp" preload="none" playsinline width="1920" height="1080" aria-label="Tráiler de Domingo"></video><button class="play" type="button" aria-label="Ver el tráiler"><span></span><b>Ver el tráiler</b><i>2:50</i></button></div>
 </div></section>
 
 <section class="banda hoja"><div class="w" id="recorrido" data-s='{esc(REC)}'>
@@ -275,7 +275,7 @@ inicio = f'''<div class="noche">@BARRA@
 <dialog class="pop" id="pop-nov" aria-labelledby="pop-t"><button class="x" data-cerrar aria-label="Cerrar">×</button>
  <div class="im"><img src="@R@video/trailer-4-3.webp" alt="Domingo, un estudio de escritura para Mac y Windows" width="1600" height="900" loading="lazy"></div>
  <div class="tx"><h2 id="pop-t">Llega Domingo 4.3</h2><p class="sub">Tu novela ya sabe quién sabe qué. Domingo 4.3 guarda los secretos de tu historia, arma el atlas de tu mundo y deja tu libro listo para la imprenta. Si ya tienes Domingo, es gratis.</p>
- <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@#trailer" data-cerrar-ir>Ver el tráiler</a><a class="btn s" href="@R@novedades/#v43">Ver lo nuevo</a></div></div></dialog>'''
+ <div class="acc" style="margin-top:18px"><a class="btn p" href="@R@novedades/#v43">Ver el tráiler de la 4.3</a><a class="btn s" href="@R@#trailer" data-cerrar-ir>Conocer Domingo</a></div></div></dialog>'''
 pagina('', 'Domingo · Escribe como si fuera domingo', 'Un estudio de escritura en español para Mac y Windows: novela, tesis, guion o diario en un solo archivo tuyo, con diez estudios y tres compañeros.', inicio, noche=True, extra_head=f'\n<link rel="stylesheet" href="{FUENTES_EST}">')
 
 # ---------------------------------------------------------------- FUNCIONES
